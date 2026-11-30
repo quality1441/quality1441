@@ -25,12 +25,12 @@ Software QA engineer, dad, and streamer. I build tools that make streams more en
 
 ## Live apps
 
-| App | What it is | Try it |
-|-----|------------|--------|
-| **Spindle Challenge Wheel** | Random challenges for popular games | [![Open](https://img.shields.io/badge/Open-Live_app-2ea44f)](https://quality1441.github.io/challenge-wheel/) |
-| **Spindle Stream Wheel** | Viewer interaction wheel for streams | [![Open](https://img.shields.io/badge/Open-Live_app-2ea44f)](https://quality1441.github.io/spindle/) |
-| <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/fb0ad136e9eaa4297a1ab3440d88ecb7209f44a2/capsule_184x69.jpg" alt="STS2" height="18" /> **Spire Folio** | Slay the Spire 2 art by game version | [![Open](https://img.shields.io/badge/Open-Live_app-2ea44f)](https://quality1441.github.io/spire-folio/) |
-| **60 Second Clip Creator** | Cut long VODs into captioned Shorts | [![Open](https://img.shields.io/badge/Open-Live_app-2ea44f)](https://60scc.vercel.app/) |
+| | App | What it is | Try it |
+|:--:|-----|------------|--------|
+| <img src="assets/spindle-challenge-wheel.png" alt="" width="40" height="40" /> | **Spindle Challenge Wheel** | Random challenges for popular games | [![Open](https://img.shields.io/badge/Open-Live_app-2ea44f)](https://quality1441.github.io/challenge-wheel/) |
+| <img src="assets/spindle-stream-wheel.svg" alt="" width="40" height="40" /> | **Spindle Stream Wheel** | Viewer interaction wheel for streams | [![Open](https://img.shields.io/badge/Open-Live_app-2ea44f)](https://quality1441.github.io/spindle/) |
+| <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/fb0ad136e9eaa4297a1ab3440d88ecb7209f44a2/capsule_184x69.jpg" alt="STS2" height="28" /> | **Spire Folio** | Slay the Spire 2 art by game version | [![Open](https://img.shields.io/badge/Open-Live_app-2ea44f)](https://quality1441.github.io/spire-folio/) |
+| <img src="assets/60scc.svg" alt="" width="40" height="40" /> | **60 Second Clip Creator** | Cut long VODs into captioned Shorts | [![Open](https://img.shields.io/badge/Open-Live_app-2ea44f)](https://60scc.vercel.app/) |
 
 ---
 
