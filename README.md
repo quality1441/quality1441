@@ -2,7 +2,20 @@
 
 Software QA engineer, dad, and streamer. I build tools that make streams more engaging and game nights more fun, mostly around **Slay the Spire 2** and creator workflows.
 
-[My Game My Life](https://mygamemylifeproductions.com/) · [Twitch](https://www.twitch.tv/qaulitytv) · [YouTube](https://www.youtube.com/channel/UCt54IF_LhyLHAQbf1pB2BSA) · [Discord](https://qaulity.s.gy/github) · [Patreon](https://www.patreon.com/cw/Qaulity/membership)
+## Channels
+
+[Twitch](https://www.twitch.tv/qaulitytv) · [YouTube](https://www.youtube.com/channel/UCt54IF_LhyLHAQbf1pB2BSA) · [Patreon](https://www.patreon.com/cw/Qaulity/membership) · [Discord](https://qaulity.s.gy/github) · [My Game My Life](https://mygamemylifeproductions.com/)
+
+---
+
+## Slay the Spire 2 mods
+
+| Mod | What it does | Steam | Nexus |
+|-----|----------------|-------|-------|
+| **Mutations** | Custom Run modifier: permanent buffs and flaws before you climb | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3755226705) | [Nexus](https://www.nexusmods.com/slaythespire2/mods/1318) |
+| **Infinite Ascent** | Keep climbing past Act 3 with escalating maps, bosses, and scorecards | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3748097973) | [Nexus](https://www.nexusmods.com/slaythespire2/mods/1339) |
+| **Safeguard Ascent** | Demo: ward-based climb built on Mutations (Steam only for now) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3843944289) | — |
+| **Neow's Workbench** | Debug / balance tools for STS2 (blocks Daily while enabled) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3797147271) | — |
 
 ---
 
@@ -23,16 +36,13 @@ Software QA engineer, dad, and streamer. I build tools that make streams more en
 | [**stream-the-spire**](https://github.com/quality1441/stream-the-spire) | Live card, relic, and potion toasts for STS2 streams (mod + OBS overlay) |
 | [**spire-folio**](https://github.com/quality1441/spire-folio) | Versioned STS2 images for overlays and editing |
 | [**quality-stream-kit**](https://github.com/quality1441/quality-stream-kit) | Local OBS kit: chat, Streamer.bot alerts, rewards, music |
-| [**60SecondClipCreator**](https://github.com/quality1441/60SecondClipCreator) | Cut long VODs into captioned Shorts on your PC |
-| [**sts2-hidden-map**](https://github.com/quality1441/sts2-hidden-map) | Only show the next floor options |
-| [**sts2-rolling-boulder-to-potato**](https://github.com/quality1441/sts2-rolling-boulder-to-potato) | Rolling Boulder becomes a potato |
 
 ---
 
 ## Right now
 
 - Shipping stream tooling people can actually run locally
-- Growing STS2 mods and overlays for creators
+- Growing STS2 mods on Steam Workshop and Nexus
 - Keeping Spire Folio current as stable patches land
 
 ---
