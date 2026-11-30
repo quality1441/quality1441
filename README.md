@@ -26,6 +26,7 @@ Software QA engineer, dad, and streamer. I build tools that make streams more en
 | **Challenge Wheel** | Random challenges for game nights and runs | [Open](https://quality1441.github.io/challenge-wheel/) |
 | **Spindle** | Viewer interaction wheel for streams | [Open](https://quality1441.github.io/spindle/) |
 | **Spire Folio** | Slay the Spire 2 art by game version | [Open](https://quality1441.github.io/spire-folio/) |
+| **60 Second Clip Creator** | Cut long VODs into captioned Shorts | [Open](https://60scc.vercel.app/) |
 
 ---
 
