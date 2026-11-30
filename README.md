@@ -1,71 +1,42 @@
-| Stream the Spire | Mutations | 
-|---------|----------------|
-| <img alt="preview of Stream the Spire" src="https://github.com/user-attachments/assets/ab9f1854-15d5-4ea3-bd70-0a4197735d0d" /> | <img alt="preview of Mutations" src="https://github.com/user-attachments/assets/e6d03f4c-8955-4e1b-a9b5-9e9ed8bac64c" /> |
-
 # Hi, I'm Quality (Mike)
 
-I am a part-time content creator and beginner tool builder. I generally make things that extend how I play and stream, and that help other creators grow through **engagement** (interactions) and **efficiency** (overlays, versioned art, less time on editing).
+Software QA engineer, dad, and streamer. I build tools that make streams more engaging and game nights more fun, mostly around **Slay the Spire 2** and creator workflows.
 
-**Find me:** [Twitch](https://www.twitch.tv/qaulitytv) · [YouTube](https://www.youtube.com/channel/UCt54IF_LhyLHAQbf1pB2BSA) · [Discord](https://qaulity.s.gy/github) · [Patreon](https://www.patreon.com/cw/Qaulity)
-
----
-
-## Try these (live apps)
-
-## Tools
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://quality1441.github.io/challenge-wheel">
-        <img width="1536" height="1024" alt="challenge-wheel-brand" src="https://github.com/user-attachments/assets/bf57e8c6-9e78-44bf-9f2a-9868cda64d13" />
-      </a>
-      <br /><strong>Challenge Wheel</strong><br /><br />
-      Random challenges for game nights and runs. Includes daily rolled challenges to help promote community engagement. One spin. One run. 
-      <br /><br />https://quality1441.github.io/challenge-wheel
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://quality1441.github.io/spindle/">
-        <img width="1536" height="1024" alt="spindle-stream-overlay-brand" src="https://github.com/user-attachments/assets/64cecb78-e7b7-4183-a430-6361a16ead6f" />
-      </a>
-      <br /><strong>Spindle</strong><br /><br />
-      Viewer interaction wheel overlay: more engaging than generic redeems. One spin. One moment.
-      <br /><br />https://quality1441.github.io/spindle/
-    </td>
-  </tr>
-</table>
-
-**Challenge Wheel** was born from years of playing with family and friends: we mixed games up with random challenges and talked about building something for a long time. But life always got in the way, until now.
-
-**Spindle** is for streams: randomness you can talk up before the spin, with outcomes that are usually fun and very rarely something I would rather not do. Fully customizable, use it however your viewers prefer!
+[My Game My Life](https://mygamemylifeproductions.com/) · [Twitch](https://www.twitch.tv/qaulitytv) · [YouTube](https://www.youtube.com/channel/UCt54IF_LhyLHAQbf1pB2BSA) · [Discord](https://qaulity.s.gy/github) · [Patreon](https://www.patreon.com/cw/Qaulity/membership)
 
 ---
 
-## Slay the Spire 2 (repos and releases)
+## Live apps
 
-| Project | What it does | Link |
-|---------|----------------|------|
-| **Stream the Spire** | Live card, relic, and potion toasts in OBS. Local server + game mod. | 🗃️[REPO](https://github.com/quality1441/sts2-stream-overlay) ⬇️[Download](https://github.com/quality1441/sts2-stream-overlay/releases)   <br>🎥 [Video](https://youtu.be/AYFSaeBVvkM) |
-| **sts2-image-versions** | Versioned STS2 art per stable patch. Feeds the Stream the Spire and saves me editing time. | 🗃️[REPO](https://github.com/quality1441/sts2-image-versions) ⬇️[Download](https://github.com/quality1441/sts2-image-versions/releases)|
-| **Infinite Floors** | Clear Acts 1–3 as usual, then keep climbing through new random biomes instead of facing the Architect and ending the run. | 🗃️[REPO](https://github.com/quality1441/sts2-infinite-floors-mod) ⬇️[Download](https://github.com/quality1441/sts2-infinite-floors-mod/releases)|
-| **Mutations** | Inspired by my experiences playing the Gamma World RPG, this mod adds **mutations** to your play-through. Some good and some bad. | 🗃️[REPO](https://github.com/quality1441/mutations) ⬇️[Download](https://github.com/quality1441/mutations/releases) |
-| **Hidden Map** | This is a mod that I am using in a future, larger project but I thought some people may enjoy it. It's simple, really. Only show your immediate map choices. The rest of the map is "hidden". | 🗃️[REPO](https://github.com/quality1441/sts2-hidden-map) ⬇️[Download](https://github.com/quality1441/sts2-hidden-map/releases) |
-| **Rolling Boulder to Potato** | The simplest of mods, inspired by a sts2 streamer's audience. Convert the Rolling Boulder into a random potato image. | 🗃️[REPO](https://github.com/quality1441/sts2-rolling-boulder-to-potato) ⬇️[Download](https://github.com/quality1441/sts2-rolling-boulder-to-potato/releases) |
+| App | What it is | Try it |
+|-----|------------|--------|
+| **Challenge Wheel** | Random challenges for game nights and runs | [Open](https://quality1441.github.io/challenge-wheel/) |
+| **Spindle** | Viewer interaction wheel for streams | [Open](https://quality1441.github.io/spindle/) |
+| **Spire Folio** | Slay the Spire 2 art by game version | [Open](https://quality1441.github.io/spire-folio/) |
 
 ---
 
-## What I'm working toward
+## Featured projects
 
-- **sts2-image-versions:** New folders as stable game releases ship (no beta captures).
-- **Stream the Spire:** Multiple saved layouts for different stream setups.
-- **Challenge Wheel & Spindle:** Twitch and YouTube integration so viewers can spin when the streamer allows it.
-- **Infinite Floors:** More tuning and example videos.
-- **Mutations:** Balancing and bug reports.
-- **STS2 - New Game Mode:** I am building pieces of this now and publishing some of the pieces as standalone in the hopes that people will enjoy them. Look for the full release later this year.
+| Project | What it does |
+|---------|----------------|
+| [**stream-the-spire**](https://github.com/quality1441/stream-the-spire) | Live card, relic, and potion toasts for STS2 streams (mod + OBS overlay) |
+| [**spire-folio**](https://github.com/quality1441/spire-folio) | Versioned STS2 images for overlays and editing |
+| [**quality-stream-kit**](https://github.com/quality1441/quality-stream-kit) | Local OBS kit: chat, Streamer.bot alerts, rewards, music |
+| [**60SecondClipCreator**](https://github.com/quality1441/60SecondClipCreator) | Cut long VODs into captioned Shorts on your PC |
+| [**sts2-hidden-map**](https://github.com/quality1441/sts2-hidden-map) | Only show the next floor options |
+| [**sts2-rolling-boulder-to-potato**](https://github.com/quality1441/sts2-rolling-boulder-to-potato) | Rolling Boulder becomes a potato |
+
+---
+
+## Right now
+
+- Shipping stream tooling people can actually run locally
+- Growing STS2 mods and overlays for creators
+- Keeping Spire Folio current as stable patches land
 
 ---
 
 ## Disclaimer
 
-_Slay the Spire 2_ and related assets are property of Mega Crit Games. These projects are unofficial fan/community tools, not affiliated with or endorsed by Mega Crit.
-_Gamma World_ is owned by Wizards of the Coast and the Mutations mod is not affiliated with them in any way. 
+_Slay the Spire 2_ and related assets belong to Mega Crit Games. These projects are unofficial fan tools and are not affiliated with or endorsed by Mega Crit.
