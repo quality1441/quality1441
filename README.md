@@ -11,7 +11,7 @@ I use AI coding agents to accelerate my work but I still own architecture, tests
   <a href="https://mygamemylifeproductions.com/"><img src="https://img.shields.io/badge/MGML-Site-111111?style=for-the-badge" alt="My Game My Life" /></a>
 </p>
 
-[Site](https://mygamemylifeproductions.com/) · [GitHub](https://github.com/quality1441) · [Discord](https://qaulity.s.gy/github) · [YouTube](https://www.youtube.com/channel/UCt54IF_LhyLHAQbf1pB2BSA) · [Play Poolland](https://poolland.qaulity1441.workers.dev/)
+[Site](https://mygamemylifeproductions.com/) · [Discord](https://qaulity.s.gy/github) · [YouTube](https://www.youtube.com/channel/UCt54IF_LhyLHAQbf1pB2BSA) · [Play Poolland](https://poolland.qaulity1441.workers.dev/)
 
 **Jump:** [Featured](#featured-projects) · [Live apps](#live-apps) · [STS2 mods](#slay-the-spire-2-mods) · [Skills](#skills) · [Google auth](#google-auth-across-products) · [How I work](#how-i-work--ai) · [Building](#currently-building) · [Contact](#contact)
 
