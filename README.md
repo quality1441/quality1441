@@ -1,30 +1,19 @@
-<div align="center">
-
 # Mike · Software QA Engineer & Builder
 
 **I ship tools people can run.** Games, game mods, stream overlays, creator apps, and QA workflows.  
 I use AI coding agents to accelerate my work but I still own architecture, tests, and what ships.
 
-[Site](https://mygamemylifeproductions.com/) · [GitHub](https://github.com/quality1441) · [Discord](https://qaulity.s.gy/github) · [YouTube](https://www.youtube.com/channel/UCt54IF_LhyLHAQbf1pB2BSA) · [Play Poolland](https://poolland.qaulity1441.workers.dev/)
-
 <p>
-  <a href="https://mygamemylifeproductions.com/"><img src="https://img.shields.io/badge/Portfolio-MGML-111111?style=for-the-badge" alt="MGML" /></a>
-  <a href="https://poolland.qaulity1441.workers.dev/"><img src="https://img.shields.io/badge/Live-Poolland-1a7f37?style=for-the-badge" alt="Poolland" /></a>
-  <a href="https://quality1441.github.io/challenge-wheel/"><img src="https://img.shields.io/badge/Live-Spindle-c9a227?style=for-the-badge" alt="Spindle" /></a>
-  <a href="https://60scc.vercel.app/"><img src="https://img.shields.io/badge/Live-60scc-2ea44f?style=for-the-badge" alt="60scc" /></a>
+  <a href="https://www.twitch.tv/qaulitytv"><img src="https://img.shields.io/badge/Twitch-Live-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" /></a>
+  <a href="https://www.youtube.com/channel/UCt54IF_LhyLHAQbf1pB2BSA"><img src="https://img.shields.io/badge/YouTube-QAulityTV-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://www.patreon.com/cw/Qaulity/membership"><img src="https://img.shields.io/badge/Patreon-Support-F96854?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon" /></a>
+  <a href="https://qaulity.s.gy/github"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://mygamemylifeproductions.com/"><img src="https://img.shields.io/badge/MGML-Site-111111?style=for-the-badge" alt="My Game My Life" /></a>
 </p>
 
-</div>
+[Site](https://mygamemylifeproductions.com/) · [GitHub](https://github.com/quality1441) · [Discord](https://qaulity.s.gy/github) · [YouTube](https://www.youtube.com/channel/UCt54IF_LhyLHAQbf1pB2BSA) · [Play Poolland](https://poolland.qaulity1441.workers.dev/)
 
----
-
-## Jump to
-
-| | | |
-|:--|:--|:--|
-| [Featured projects](#featured-projects) | [Live apps](#live-apps) | [STS2 mods](#slay-the-spire-2-mods) |
-| [Skills](#skills) | [Google auth](#google-auth-across-products) | [How I work](#how-i-work--ai) |
-| [Building now](#currently-building) | [Contact](#contact) | |
+**Jump:** [Featured](#featured-projects) · [Live apps](#live-apps) · [STS2 mods](#slay-the-spire-2-mods) · [Skills](#skills) · [Google auth](#google-auth-across-products) · [How I work](#how-i-work--ai) · [Building](#currently-building) · [Contact](#contact)
 
 ---
 
@@ -32,14 +21,13 @@ I use AI coding agents to accelerate my work but I still own architecture, tests
 
 ### 1) Poolland · live browser game
 
-<a href="https://poolland.qaulity1441.workers.dev/">
-  <img src="assets/poolland-hero.png" alt="Poolland start screen: silly-cue 8-ball with local and online play" width="900" />
-</a>
+<img src="assets/poolland-logo.svg" alt="Poolland" height="40" />
+
+Silly-cue 8-ball: hot-seat + online room codes.
 
 | | |
 |--|--|
 | **Play** | [poolland.qaulity1441.workers.dev](https://poolland.qaulity1441.workers.dev/) |
-| **What it is** | Silly-cue 8-ball: hot-seat + online room codes |
 | **Stack** | TypeScript · Vite · WebSockets · Cloudflare Workers / Durable Objects |
 | **Highlights** | Custom physics · typed rules + tests · Google sign-in · cloud progress · Poolside Radio |
 
@@ -47,38 +35,16 @@ I use AI coding agents to accelerate my work but I still own architecture, tests
 
 ### 2) QA Autopilot · Jira → Claude → TestRail → Playwright
 
-<img src="assets/qa-autopilot-flow.svg" alt="QA Autopilot flow from Jira through Claude and TestRail to optional Playwright" width="900" />
-
 End-to-end **QA engineer workflow**. A person confirms every write to TestRail.
 
-<table>
-<tr>
-<td width="25%" valign="top">
+`Jira` → `Claude` → `TestRail` → `Playwright` (optional)
 
-**Jira**<br/>
-Monitor finds tickets in ready-for-testing
-
-</td>
-<td width="25%" valign="top">
-
-**Claude**<br/>
-Drafts cases from ticket + team rules
-
-</td>
-<td width="25%" valign="top">
-
-**TestRail**<br/>
-Local importer after human preview
-
-</td>
-<td width="25%" valign="top">
-
-**Playwright**<br/>
-Optional: score cases, draft UI tests
-
-</td>
-</tr>
-</table>
+| Step | Role |
+|------|------|
+| **Jira** | Monitor finds tickets in ready-for-testing |
+| **Claude** | Drafts cases from ticket + team rules |
+| **TestRail** | Local importer after human preview |
+| **Playwright** | Optional: score cases, draft UI tests |
 
 Drafts stay drafts until a tester runs them with evidence. Settings ship blank/sanitized per org.
 
@@ -86,14 +52,13 @@ Drafts stay drafts until a tester runs them with evidence. Settings ship blank/s
 
 ### 3) Spindle Challenge Wheel · live stream tool
 
-<a href="https://quality1441.github.io/challenge-wheel/">
-  <img src="assets/challenge-wheel-hero.png" alt="Spindle Challenge Wheel game picker with Google sign-in" width="420" />
-</a>
+<img src="assets/spindle-challenge-wheel.png" alt="Spindle Challenge Wheel" height="40" />
+
+Multi-game challenge spins for OBS / browsers.
 
 | | |
 |--|--|
 | **Open** | [quality1441.github.io/challenge-wheel](https://quality1441.github.io/challenge-wheel/) |
-| **What it is** | Multi-game challenge spins for OBS / browsers |
 | **Highlights** | Daily UTC draws · Google auth + settings sync · Discord dailies · 25+ games |
 
 ---
@@ -106,62 +71,14 @@ Lower-overhead avatar streaming for **smaller creators** who cannot spare a heav
 
 ## Live apps
 
-<table>
-<tr>
-<td width="50%" valign="top" align="center">
-<a href="https://poolland.qaulity1441.workers.dev/">
-<img src="assets/poolland-logo.svg" alt="Poolland" height="56" /><br/>
-<strong>Poolland</strong>
-</a><br/>
-Silly-cue 8-ball · online rooms<br/>
-<a href="https://poolland.qaulity1441.workers.dev/">Play</a>
-</td>
-<td width="50%" valign="top" align="center">
-<a href="https://quality1441.github.io/challenge-wheel/">
-<img src="assets/spindle-share.png" alt="Spindle Challenge Wheel" height="56" /><br/>
-<strong>Challenge Wheel</strong>
-</a><br/>
-Game challenges · Google sync<br/>
-<a href="https://quality1441.github.io/challenge-wheel/">Open</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center">
-<a href="https://quality1441.github.io/spindle/">
-<img src="assets/spindle-stream-wheel.svg" alt="Spindle Stream Wheel" height="56" /><br/>
-<strong>Stream Wheel</strong>
-</a><br/>
-Transparent OBS overlay<br/>
-<a href="https://quality1441.github.io/spindle/">Open</a>
-</td>
-<td width="50%" valign="top" align="center">
-<a href="https://60scc.vercel.app/">
-<img src="assets/60scc.svg" alt="60 Second Clip Creator" height="56" /><br/>
-<strong>60 Second Clip Creator</strong>
-</a><br/>
-Local Shorts · captions · YouTube OAuth<br/>
-<a href="https://60scc.vercel.app/">Open</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center">
-<a href="https://quality1441.github.io/spire-folio/">
-<img src="assets/sts2-capsule.jpg" alt="Spire Folio" height="40" /><br/>
-<strong>Spire Folio</strong>
-</a><br/>
-STS2 art by game version<br/>
-<a href="https://quality1441.github.io/spire-folio/">Open</a>
-</td>
-<td width="50%" valign="top" align="center">
-<a href="https://quality1441.github.io/infinite-ascent-leaderboard/">
-<img src="assets/mod-infinite-ascent.jpg" alt="Infinite Ascent Leaderboard" height="48" /><br/>
-<strong>Infinite Ascent boards</strong>
-</a><br/>
-Worker + D1 · OG share cards<br/>
-<a href="https://quality1441.github.io/infinite-ascent-leaderboard/">Open</a>
-</td>
-</tr>
-</table>
+| App | Link | Notes |
+|-----|------|-------|
+| <img src="assets/poolland-logo.svg" alt="" height="20" /> **Poolland** | [Play](https://poolland.qaulity1441.workers.dev/) | Silly-cue 8-ball · online rooms |
+| <img src="assets/spindle-challenge-wheel.png" alt="" height="20" /> **Challenge Wheel** | [Open](https://quality1441.github.io/challenge-wheel/) | Game challenges · Google sync |
+| <img src="assets/spindle-stream-wheel.svg" alt="" height="20" /> **Stream Wheel** | [Open](https://quality1441.github.io/spindle/) | Transparent OBS overlay |
+| <img src="assets/60scc.svg" alt="" height="20" /> **60 Second Clip Creator** | [Open](https://60scc.vercel.app/) | Local Shorts · captions · YouTube OAuth |
+| <img src="assets/sts2-capsule.jpg" alt="" height="18" /> **Spire Folio** | [Open](https://quality1441.github.io/spire-folio/) | STS2 art by game version |
+| <img src="assets/mod-infinite-ascent.jpg" alt="" height="20" /> **Infinite Ascent boards** | [Open](https://quality1441.github.io/infinite-ascent-leaderboard/) | Worker + D1 · OG share cards |
 
 **Also public:** [Quality Stream Kit](https://github.com/quality1441/quality-stream-kit) · [Stream the Spire](https://github.com/quality1441/stream-the-spire) · [Mutations Scorecard](https://github.com/quality1441/mutations-scorecard)
 
@@ -171,35 +88,13 @@ Worker + D1 · OG share cards<br/>
 
 Unofficial fan tools. Not affiliated with or endorsed by Mega Crit.
 
-<table>
-<tr>
-<td align="center" width="20%">
-<img src="assets/mod-mutations.jpg" alt="Mutations" height="48" /><br/>
-<strong>Mutations</strong><br/>
-<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3755226705">Steam</a> · <a href="https://www.nexusmods.com/slaythespire2/mods/1318">Nexus</a>
-</td>
-<td align="center" width="20%">
-<img src="assets/mod-infinite-ascent.jpg" alt="Infinite Ascent" height="48" /><br/>
-<strong>Infinite Ascent</strong><br/>
-<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3775496400">Steam</a> · <a href="https://www.nexusmods.com/slaythespire2/mods/1339">Nexus</a>
-</td>
-<td align="center" width="20%">
-<img src="assets/sts2-capsule.jpg" alt="Safeguard Ascent" height="32" /><br/>
-<strong>Safeguard Ascent</strong><br/>
-<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3843944289">Steam</a>
-</td>
-<td align="center" width="20%">
-<img src="assets/sts2-capsule.jpg" alt="Neow Workbench" height="32" /><br/>
-<strong>Neow's Workbench</strong><br/>
-<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3797147271">Steam</a>
-</td>
-<td align="center" width="20%">
-<strong>Samples</strong><br/>
-<a href="https://github.com/quality1441/sts2-hidden-map">Hidden Map</a><br/>
-<a href="https://github.com/quality1441/sts2-rolling-boulder-to-potato">Potato boulder</a>
-</td>
-</tr>
-</table>
+| | Mod | Get it |
+|:--:|-----|--------|
+| <img src="assets/mod-mutations.jpg" alt="" width="32" height="32" /> | **Mutations** | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3755226705) · [Nexus](https://www.nexusmods.com/slaythespire2/mods/1318) |
+| <img src="assets/mod-infinite-ascent.jpg" alt="" width="32" height="32" /> | **Infinite Ascent** | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3775496400) · [Nexus](https://www.nexusmods.com/slaythespire2/mods/1339) |
+| <img src="assets/sts2-capsule.jpg" alt="" height="20" /> | **Safeguard Ascent** | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3843944289) |
+| <img src="assets/sts2-capsule.jpg" alt="" height="20" /> | **Neow's Workbench** | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3797147271) |
+| | **Samples** | [Hidden Map](https://github.com/quality1441/sts2-hidden-map) · [Potato boulder](https://github.com/quality1441/sts2-rolling-boulder-to-potato) |
 
 ---
 
@@ -279,9 +174,9 @@ Secrets stay off the client. Guests remain available where friction would kill t
 
 ## Currently building
 
-1. **QA Autopilot** — deepen Jira → Claude → TestRail → Playwright with safer defaults  
-2. **Lightweight VTuber tool** — modest-PC avatar streaming  
-3. **Poolland** — keep [the live build](https://poolland.qaulity1441.workers.dev/) improving  
+1. **QA Autopilot** - deepen Jira → Claude → TestRail → Playwright with safer defaults  
+2. **Lightweight VTuber tool** - modest-PC avatar streaming  
+3. **Poolland** - keep [the live build](https://poolland.qaulity1441.workers.dev/) improving  
 4. Creator tooling polish (clipping, captions, stream kits)  
 5. STS2 mods + Spire Folio as the game patches  
 
@@ -297,9 +192,3 @@ Open to **software engineering**, **QA automation**, and **full-stack / tooling*
 | **GitHub** | [github.com/quality1441](https://github.com/quality1441) |
 | **Discord** | [qaulity.s.gy/github](https://qaulity.s.gy/github) |
 | **Play** | [Poolland](https://poolland.qaulity1441.workers.dev/) |
-
-<div align="center">
-
-<img src="assets/poolland-icon.svg" alt="" height="40" />
-
-</div>
