@@ -1,190 +1,307 @@
+<div align="center">
+
+<img src="assets/mgml-banner.png" alt="My Game My Life Productions" width="720" />
+
 # Mike · Software QA Engineer & Builder
 
-I ship tools end to end: desktop helpers, browser games, game mods, live overlays, and small backends. My background is **software quality assurance**, so I care about reproducible installs, clear docs, and products people can actually run. I use **AI coding agents** to accelerate implementation and exploration, then apply the same QA bar I would on any teammate’s work.
+**Ship tools people can run.** Games, stream overlays, creator apps, and QA workflows.  
+AI coding agents accelerate the work. I still own architecture, tests, and what ships.
 
-**Focus:** full-stack product work, browser games, creator tooling, lightweight streaming tools for smaller creators, Windows-first apps, and community-facing features for games and live streams.
+[Site](https://mygamemylifeproductions.com/) · [GitHub](https://github.com/quality1441) · [Discord](https://qaulity.s.gy/github) · [YouTube](https://www.youtube.com/channel/UCt54IF_LhyLHAQbf1pB2BSA) · [Play Poolland](https://poolland.qaulity1441.workers.dev/)
 
 <p>
-  <a href="https://mygamemylifeproductions.com/"><img src="https://img.shields.io/badge/Portfolio_site-MGML-111111?style=for-the-badge" alt="My Game My Life Productions" /></a>
-  <a href="https://www.youtube.com/channel/UCt54IF_LhyLHAQbf1pB2BSA"><img src="https://img.shields.io/badge/YouTube-QAulityTV-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="https://qaulity.s.gy/github"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://www.patreon.com/cw/Qaulity/membership"><img src="https://img.shields.io/badge/Patreon-Support-F96854?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon" /></a>
+  <a href="https://mygamemylifeproductions.com/"><img src="https://img.shields.io/badge/Portfolio-MGML-111111?style=for-the-badge" alt="MGML" /></a>
+  <a href="https://poolland.qaulity1441.workers.dev/"><img src="https://img.shields.io/badge/Live-Poolland-1a7f37?style=for-the-badge" alt="Poolland" /></a>
+  <a href="https://quality1441.github.io/challenge-wheel/"><img src="https://img.shields.io/badge/Live-Spindle-c9a227?style=for-the-badge" alt="Spindle" /></a>
+  <a href="https://60scc.vercel.app/"><img src="https://img.shields.io/badge/Live-60scc-2ea44f?style=for-the-badge" alt="60scc" /></a>
 </p>
 
-[GitHub](https://github.com/quality1441) · [MGML](https://mygamemylifeproductions.com/) · [Discord](https://qaulity.s.gy/github) · [YouTube](https://www.youtube.com/channel/UCt54IF_LhyLHAQbf1pB2BSA)
+</div>
 
 ---
 
-## What I bring
+## Jump to
 
-| Area | How it shows up in my work |
-|------|----------------------------|
-| **QA mindset** | Debug tooling, operator dashboards, local-first installs, human-gated TestRail writes, explicit test seats and feedback loops |
-| **Product ownership** | Idea → ship → docs → Steam Workshop / Nexus / GitHub Pages / Vercel / Cloudflare |
-| **Full-stack range** | C# game mods and .NET servers, TypeScript/JS web apps, Python media and OBS tooling |
-| **Real users** | Stream overlays, challenge wheels, leaderboards, and mods used by players and creators |
-| **Ops literacy** | Cloudflare Workers + D1 + Durable Objects, GitHub Pages, PowerShell deploy scripts, Windows packaging |
-| **Auth & identity** | Google sign-in and OAuth wired across web apps, Workers, and creator tools (with guest paths when useful) |
-| **AI-accelerated delivery** | Use coding agents to draft, explore, and speed iteration while I own architecture, testing, and what ships |
+| | | |
+|:--|:--|:--|
+| [Featured projects](#featured-projects) | [Live apps](#live-apps) | [STS2 mods](#slay-the-spire-2-mods) |
+| [Skills](#skills) | [Google auth](#google-auth-across-products) | [How I work](#how-i-work--ai) |
+| [Building now](#currently-building) | [Contact](#contact) | |
 
 ---
 
-## Skills in practice
+## Featured projects
 
-**Languages:** C# · TypeScript · JavaScript · Python · HTML/CSS · PowerShell  
-**Platforms & runtimes:** .NET · Node.js · Vite · Next.js · browser static sites · Windows desktop helpers  
-**Backend & data:** Cloudflare Workers · D1 · Durable Objects · WebSockets · local HTTP services  
-**Auth:** Google Identity Services · OAuth 2.0 (web clients) · ID-token verify via JWKS · session cookies · YouTube Data API OAuth  
-**QA toolchain:** Jira · TestRail · Playwright · Claude plugins / skills · human-in-the-loop importers  
-**Media & creator stack:** ffmpeg · yt-dlp · faster-whisper · OBS WebSocket · Streamer.bot · Discord webhooks/bots  
-**Delivery:** GitHub Pages · Vercel · Cloudflare Workers · Steam Workshop · Nexus Mods · release zips + installers  
-**Practices:** reverse-engineered game hooks (Harmony-style mods), config GUIs, docs-first setup, privacy-minded local processing, AI-assisted implementation with human review
+### 1) Poolland · live browser game
 
----
-
-## Featured work
-
-### Latest: Poolland
-
-Browser 8-ball with silly cues, custom physics, and online rooms. My most recent full-stack game project.
-
-**Play:** [poolland.qaulity1441.workers.dev](https://poolland.qaulity1441.workers.dev/)
+<a href="https://poolland.qaulity1441.workers.dev/">
+  <img src="assets/poolland-hero.png" alt="Poolland start screen: silly-cue 8-ball with local and online play" width="900" />
+</a>
 
 | | |
 |--|--|
-| **Live** | Hot-seat and online room codes on Cloudflare (static assets + Durable Object room server) |
-| **Stack** | TypeScript, Vite, WebSockets, Cloudflare Workers / Durable Objects for rooms, accounts, and stats |
-| **Play** | Data-driven cues, aim prediction, english, pocket modes, table themes, Poolside Radio, career stats |
-| **Online** | Server-authoritative sim/rules, deterministic reconciliation, Google sign-in + cloud progress |
-| **Craft** | Typed rules engine with tests, shared client/server physics, production deploy docs |
+| **Play** | [poolland.qaulity1441.workers.dev](https://poolland.qaulity1441.workers.dev/) |
+| **What it is** | Silly-cue 8-ball: hot-seat + online room codes |
+| **Stack** | TypeScript · Vite · WebSockets · Cloudflare Workers / Durable Objects |
+| **Highlights** | Custom physics · typed rules + tests · Google sign-in · cloud progress · Poolside Radio |
 
-### QA Autopilot (in progress)
+---
 
-End-to-end **QA engineer workflow** that connects **Jira → Claude → TestRail → Playwright**, with a person confirming every write to TestRail.
+### 2) QA Autopilot · Jira → Claude → TestRail → Playwright
 
-| Piece | Role |
-|-------|------|
-| **Claude plugin** | Watches “ready for testing” tickets, drafts cases from ticket + team scoping rules, packages CSV / run file / PDF |
-| **Monitor task** | Scheduled read-only Jira watcher (no auto-comments, transitions, or TestRail writes) |
-| **Local TestRail importer** | Preview screen, then create cases and a run only after human confirm |
-| **Optional analytics** | Score cases for automation worthiness; draft Playwright UI tests for the best candidates |
+<img src="assets/qa-autopilot-flow.svg" alt="QA Autopilot flow from Jira through Claude and TestRail to optional Playwright" width="900" />
 
-Design principles: drafts stay drafts until a tester runs them with evidence; settings are blank/sanitized for each org; AI accelerates the repeatable middle of QA work without removing judgment.
+End-to-end **QA engineer workflow**. A person confirms every write to TestRail.
 
-### In progress: lightweight VTuber tool
+<table>
+<tr>
+<td width="25%" valign="top">
 
-Building a **lighter-weight VTuber / avatar streaming option** aimed at smaller content creators who find common VTuber stacks too heavy for their machines or workflows. Goal: keep the useful tracking and OBS-friendly output, drop the bloat, and stay practical on modest PCs.
+**Jira**<br/>
+Monitor finds tickets in ready-for-testing
 
-Status: active development. Public demo link will be added when there is a build others can run.
+</td>
+<td width="25%" valign="top">
 
-### Creator & media tools
+**Claude**<br/>
+Drafts cases from ticket + team rules
 
-| Project | Stack | Outcome |
-|---------|-------|---------|
-| **[60 Second Clip Creator](https://60scc.vercel.app/)** | TypeScript, Python, ffmpeg, Whisper | Local Windows Shorts pipeline: download, transcribe, caption, 9:16 export; Google sign-in + YouTube OAuth upload; early-access site on Vercel |
-| **[Quality Stream Kit](https://github.com/quality1441/quality-stream-kit)** | Python, JS, OBS, Streamer.bot | Local OBS starter kit: combined Twitch/YouTube chat, alerts, rewards, ending credits, config GUI |
-| **[Stream the Spire](https://github.com/quality1441/stream-the-spire)** | C#, .NET, HTML/JS overlay | Live card/relic/potion toasts for Slay the Spire 2 streams (game mod + local server + OBS browser source) |
+</td>
+<td width="25%" valign="top">
 
-### Live web apps
+**TestRail**<br/>
+Local importer after human preview
 
-| App | Live demo | What it demonstrates |
-|-----|-----------|----------------------|
-| **Poolland** | [Open](https://poolland.qaulity1441.workers.dev/) | Silly-cue 8-ball, online rooms, Google auth, Cloudflare Workers + Durable Objects |
-| <img src="assets/spindle-challenge-wheel.png" alt="" width="28" height="28" /> **Spindle Challenge Wheel** | [Open](https://quality1441.github.io/challenge-wheel/) | Multi-game challenges, daily UTC draws, Google sign-in + synced settings via Worker, Discord daily posts, OBS-friendly static site |
-| <img src="assets/spindle-stream-wheel.svg" alt="" width="28" height="28" /> **Spindle Stream Wheel** | [Open](https://quality1441.github.io/spindle/) | Transparent OBS overlay, wheel/card/deck views, localStorage sets |
-| **Spire Folio** | [Open](https://quality1441.github.io/spire-folio/) | Versioned Slay the Spire 2 image catalog for overlays and editors |
-| **Infinite Ascent Leaderboard** | [Open](https://quality1441.github.io/infinite-ascent-leaderboard/) | Public boards + Worker/D1 API, OG share cards, Google-gated operator dashboard (allowlisted emails) |
-| **Mutations Scorecard** | [Repo](https://github.com/quality1441/mutations-scorecard) | Compare mutation loadouts and ascent runs in the browser |
+</td>
+<td width="25%" valign="top">
 
-### Game mods (shipped to players)
+**Playwright**<br/>
+Optional: score cases, draft UI tests
 
-Unofficial fan work for *Slay the Spire 2* (Mega Crit). Not affiliated with or endorsed by Mega Crit.
+</td>
+</tr>
+</table>
 
-| Mod | Role | Get it |
-|-----|------|--------|
-| **Mutations** | Custom Run modifier: permanent buffs and flaws | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3755226705) · [Nexus](https://www.nexusmods.com/slaythespire2/mods/1318) |
-| **Infinite Ascent** | Continue past Act 3 with escalating maps and scoring | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3775496400) · [Nexus](https://www.nexusmods.com/slaythespire2/mods/1339) |
-| **Safeguard Ascent** | Ward-based climb demo built on Mutations | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3843944289) |
-| **Neow's Workbench** | Debug and balance tools for STS2 | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3797147271) |
-| **Hidden Map** / **Rolling Boulder → Potato** | Smaller public C# mod samples | [hidden-map](https://github.com/quality1441/sts2-hidden-map) · [potato](https://github.com/quality1441/sts2-rolling-boulder-to-potato) |
+Drafts stay drafts until a tester runs them with evidence. Settings ship blank/sanitized per org.
+
+---
+
+### 3) Spindle Challenge Wheel · live stream tool
+
+<a href="https://quality1441.github.io/challenge-wheel/">
+  <img src="assets/challenge-wheel-hero.png" alt="Spindle Challenge Wheel game picker with Google sign-in" width="420" />
+</a>
+
+| | |
+|--|--|
+| **Open** | [quality1441.github.io/challenge-wheel](https://quality1441.github.io/challenge-wheel/) |
+| **What it is** | Multi-game challenge spins for OBS / browsers |
+| **Highlights** | Daily UTC draws · Google auth + settings sync · Discord dailies · 25+ games |
+
+---
+
+### 4) Lightweight VTuber tool · in progress
+
+Lower-overhead avatar streaming for **smaller creators** who cannot spare a heavyweight VTuber stack while gaming or producing. Public demo link lands here when a runnable build is ready.
+
+---
+
+## Live apps
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+<a href="https://poolland.qaulity1441.workers.dev/">
+<img src="assets/poolland-logo.svg" alt="Poolland" height="56" /><br/>
+<strong>Poolland</strong>
+</a><br/>
+Silly-cue 8-ball · online rooms<br/>
+<a href="https://poolland.qaulity1441.workers.dev/">Play</a>
+</td>
+<td width="50%" valign="top" align="center">
+<a href="https://quality1441.github.io/challenge-wheel/">
+<img src="assets/spindle-share.png" alt="Spindle Challenge Wheel" height="56" /><br/>
+<strong>Challenge Wheel</strong>
+</a><br/>
+Game challenges · Google sync<br/>
+<a href="https://quality1441.github.io/challenge-wheel/">Open</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+<a href="https://quality1441.github.io/spindle/">
+<img src="assets/spindle-stream-wheel.svg" alt="Spindle Stream Wheel" height="56" /><br/>
+<strong>Stream Wheel</strong>
+</a><br/>
+Transparent OBS overlay<br/>
+<a href="https://quality1441.github.io/spindle/">Open</a>
+</td>
+<td width="50%" valign="top" align="center">
+<a href="https://60scc.vercel.app/">
+<img src="assets/60scc.svg" alt="60 Second Clip Creator" height="56" /><br/>
+<strong>60 Second Clip Creator</strong>
+</a><br/>
+Local Shorts · captions · YouTube OAuth<br/>
+<a href="https://60scc.vercel.app/">Open</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+<a href="https://quality1441.github.io/spire-folio/">
+<img src="assets/sts2-capsule.jpg" alt="Spire Folio" height="40" /><br/>
+<strong>Spire Folio</strong>
+</a><br/>
+STS2 art by game version<br/>
+<a href="https://quality1441.github.io/spire-folio/">Open</a>
+</td>
+<td width="50%" valign="top" align="center">
+<a href="https://quality1441.github.io/infinite-ascent-leaderboard/">
+<img src="assets/mod-infinite-ascent.jpg" alt="Infinite Ascent Leaderboard" height="48" /><br/>
+<strong>Infinite Ascent boards</strong>
+</a><br/>
+Worker + D1 · OG share cards<br/>
+<a href="https://quality1441.github.io/infinite-ascent-leaderboard/">Open</a>
+</td>
+</tr>
+</table>
+
+**Also public:** [Quality Stream Kit](https://github.com/quality1441/quality-stream-kit) · [Stream the Spire](https://github.com/quality1441/stream-the-spire) · [Mutations Scorecard](https://github.com/quality1441/mutations-scorecard)
+
+---
+
+## Slay the Spire 2 mods
+
+Unofficial fan tools. Not affiliated with or endorsed by Mega Crit.
+
+<table>
+<tr>
+<td align="center" width="20%">
+<img src="assets/mod-mutations.jpg" alt="Mutations" height="48" /><br/>
+<strong>Mutations</strong><br/>
+<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3755226705">Steam</a> · <a href="https://www.nexusmods.com/slaythespire2/mods/1318">Nexus</a>
+</td>
+<td align="center" width="20%">
+<img src="assets/mod-infinite-ascent.jpg" alt="Infinite Ascent" height="48" /><br/>
+<strong>Infinite Ascent</strong><br/>
+<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3775496400">Steam</a> · <a href="https://www.nexusmods.com/slaythespire2/mods/1339">Nexus</a>
+</td>
+<td align="center" width="20%">
+<img src="assets/sts2-capsule.jpg" alt="Safeguard Ascent" height="32" /><br/>
+<strong>Safeguard Ascent</strong><br/>
+<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3843944289">Steam</a>
+</td>
+<td align="center" width="20%">
+<img src="assets/sts2-capsule.jpg" alt="Neow Workbench" height="32" /><br/>
+<strong>Neow's Workbench</strong><br/>
+<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3797147271">Steam</a>
+</td>
+<td align="center" width="20%">
+<strong>Samples</strong><br/>
+<a href="https://github.com/quality1441/sts2-hidden-map">Hidden Map</a><br/>
+<a href="https://github.com/quality1441/sts2-rolling-boulder-to-potato">Potato boulder</a>
+</td>
+</tr>
+</table>
+
+---
+
+## Skills
+
+<p>
+<img src="https://img.shields.io/badge/C%23-.NET-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" />
+<br/>
+<img src="https://img.shields.io/badge/Cloudflare-Workers%20%7C%20D1%20%7C%20DO-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+<img src="https://img.shields.io/badge/Google-OAuth%20%2F%20GIS-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google" />
+<img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" />
+<img src="https://img.shields.io/badge/TestRail-QA-1f6feb?style=flat-square" alt="TestRail" />
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
+<br/>
+<img src="https://img.shields.io/badge/OBS-WebSocket-302E31?style=flat-square&logo=obsstudio&logoColor=white" alt="OBS" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+<img src="https://img.shields.io/badge/ffmpeg-media-007808?style=flat-square" alt="ffmpeg" />
+<img src="https://img.shields.io/badge/Steam%20Workshop-171a21?style=flat-square&logo=steam&logoColor=white" alt="Steam" />
+</p>
+
+| Area | Evidence in my work |
+|------|---------------------|
+| **QA** | Human-gated TestRail writes, operator dashboards, install/test seats |
+| **Full-stack** | C# mods + .NET servers, TS/JS web, Python media/OBS |
+| **Auth** | Google Identity Services, JWKS verify on Workers, YouTube OAuth |
+| **Edge** | Workers, D1, Durable Objects, OG share cards |
+| **Delivery** | Pages, Vercel, Workshop/Nexus, Windows installers |
+| **AI** | Coding agents for speed; Whisper/local models only when they serve the product |
 
 ---
 
 ## Google auth across products
 
-I reuse a familiar Google identity pattern so accounts stay consistent for creators and operators:
+| Product | Pattern |
+|---------|---------|
+| **Challenge Wheel** | GIS → Worker JWKS verify → session → settings sync |
+| **60scc / Cutline** | Google sign-in + separate YouTube upload OAuth |
+| **Poolland** | Google on [live game](https://poolland.qaulity1441.workers.dev/); guests always allowed |
+| **Infinite Ascent** | Allowlisted Google operator dashboard (no Firebase) |
 
-| Project | How Google shows up |
-|---------|---------------------|
-| **Challenge Wheel** | Google Identity Services → Worker verifies ID tokens (JWKS) → session cookie → per-user settings sync |
-| **60 Second Clip Creator / Cutline** | Google continue / sign-in for the web app; separate YouTube OAuth for upload |
-| **Poolland** | Google Sign-In on [the live game](https://poolland.qaulity1441.workers.dev/), guest names always available; cloud progress / Durable Objects path |
-| **Infinite Ascent Leaderboard** | Allowlisted Google accounts for the operator audit dashboard (no Firebase) |
-
-Guests still work where the product should stay frictionless. Secrets stay off the client; public OAuth client IDs and server-side verification where it matters.
+Secrets stay off the client. Guests remain available where friction would kill the product.
 
 ---
 
-## Other details that matter for hiring
+## How I work & AI
 
-- **OBS-first UX:** transparent overlays, local `127.0.0.1` servers, Streamer.bot packs, and docs written for real stream setups
-- **Combined chat:** Twitch and YouTube in one on-stream surface (Quality Stream Kit)
-- **Community ops:** Discord daily challenge automation, Steam Workshop + Nexus release paths, early-access tester seats with feedback expectations
-- **Windows packaging:** installers, helpers, PowerShell/cmd launchers, and “run it on your PC” product shapes
-- **Edge stack:** Workers, D1, Durable Objects, OG image/share cards for social unfurls
-- **Family studio:** [My Game, My Life Productions](https://mygamemylifeproductions.com/) sites and channels (gaming, outdoors, reviews) as the distribution side of the same builder habit
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+### Builder habits
+- Ship something runnable
+- Local-first when files/tokens matter
+- Docs and install scripts are product
+- Own design → build → real-user test → patch
 
-## How I work
+</td>
+<td width="50%" valign="top">
 
-- **Ship something runnable.** Prefer a Pages site, Workshop build, or Windows helper over a slide deck.
-- **Local-first when it matters.** Creator media and stream tools keep files and tokens on the machine when possible.
-- **Auth without locking people out.** Google for sync, uploads, and operator gates; guests where play should stay easy.
-- **Docs are part of the product.** Setup guides, config GUIs, help pages, and install scripts ship with the feature.
-- **Own the loop.** Design, implement, test with real streams/games, patch from feedback, then package again.
-- **Use AI to go faster, not to skip judgment.** Coding agents help with scaffolding, refactors, research, and first drafts. I set the product goals, review diffs, write or tighten tests, and decide what is good enough to ship.
+### AI as force multiplier
+- Accelerate drafts, refactors, research
+- Pair on hard physics/sync/packaging
+- Keep the QA bar: verify, don't trust "looks right"
+- Agents build the product; they are not the product
 
----
+</td>
+</tr>
+</table>
 
-## AI as a force multiplier
-
-I treat AI the same way I treat any powerful tool in a QA-minded workflow: accelerate the boring and exploratory parts, keep humans accountable for quality.
-
-- **Accelerate:** boilerplate, UI variants, docs drafts, research across APIs, and multi-file refactors
-- **Pair on hard problems:** game rules, physics edge cases, WebSocket sync, packaging and install scripts
-- **Keep the bar:** I still verify behavior, catch regressions, and refuse “looks right” without a runnable check
-- **Product AI vs coding AI:** media features may use local models (for example Whisper) where they serve the user; agent help is for building the product, not a substitute for product sense
+**Also:** OBS-first overlays, combined Twitch/YouTube chat, Discord automation, Windows packaging, and [MGML](https://mygamemylifeproductions.com/) as the studio/distribution side.
 
 ---
 
 ## Currently building
 
-- **QA Autopilot:** deepen the Jira → Claude → TestRail → Playwright loop with safer defaults and clearer install docs
-- **Lightweight VTuber replacement:** lower-overhead avatar streaming for smaller creators who cannot spare a full heavyweight VTuber stack while gaming or producing
-- **Poolland:** keep [the live build](https://poolland.qaulity1441.workers.dev/) improving (online play, accounts/stats, cue progression)
-- Expanding creator tooling (clipping, captions, stream kits) with clearer installs and early-tester feedback
-- Keeping STS2 mods and Spire Folio current as the game patches
-
----
-
-## Exploring / learning in public
-
-- AI inside real QA processes (Jira, TestRail, Playwright) with human gates on every write
-- Performance-minded realtime apps (tracking, overlays, games) that stay usable on modest hardware
-- Deeper TypeScript product architecture (Vite apps, typed rules engines, authoritative multiplayer)
-- Edge backends (Workers, D1, Durable Objects, share-card generation)
-- Effective AI-assisted development: prompts, review habits, and when *not* to trust generated code
-
-Forks such as VoiceStudio / voicebox are reference explorations, not my primary portfolio pieces.
+1. **QA Autopilot** — deepen Jira → Claude → TestRail → Playwright with safer defaults  
+2. **Lightweight VTuber tool** — modest-PC avatar streaming  
+3. **Poolland** — keep [the live build](https://poolland.qaulity1441.workers.dev/) improving  
+4. Creator tooling polish (clipping, captions, stream kits)  
+5. STS2 mods + Spire Folio as the game patches  
 
 ---
 
 ## Contact
 
-Open to **software engineering**, **QA automation**, and **full-stack / tooling** roles where shipping real products matters.
+Open to **software engineering**, **QA automation**, and **full-stack / tooling** roles.
 
-- Site: [mygamemylifeproductions.com](https://mygamemylifeproductions.com/)
-- GitHub: [github.com/quality1441](https://github.com/quality1441)
-- Discord: [qaulity.s.gy/github](https://qaulity.s.gy/github)
-- Play Poolland: [poolland.qaulity1441.workers.dev](https://poolland.qaulity1441.workers.dev/)
+| | |
+|--|--|
+| **Site** | [mygamemylifeproductions.com](https://mygamemylifeproductions.com/) |
+| **GitHub** | [github.com/quality1441](https://github.com/quality1441) |
+| **Discord** | [qaulity.s.gy/github](https://qaulity.s.gy/github) |
+| **Play** | [Poolland](https://poolland.qaulity1441.workers.dev/) |
+
+<div align="center">
+
+<img src="assets/poolland-icon.svg" alt="" height="40" />
+
+</div>

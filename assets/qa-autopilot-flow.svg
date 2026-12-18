@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="160" viewBox="0 0 960 160" role="img" aria-label="QA Autopilot flow: Jira to Claude to TestRail to Playwright">
+  <rect width="960" height="160" rx="16" fill="#0f1419"/>
+  <text x="24" y="36" fill="#9fb3c8" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">QA Autopilot</text>
+  <text x="24" y="58" fill="#6b7c8f" font-family="Segoe UI, Arial, sans-serif" font-size="12">Human confirms every TestRail write</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    <rect x="24" y="78" width="160" height="52" rx="10" fill="#1f6feb"/>
+    <text x="104" y="110" text-anchor="middle" fill="#ffffff">Jira</text>
+
+    <polygon points="198,104 214,96 214,112" fill="#6b7c8f"/>
+
+    <rect x="228" y="78" width="160" height="52" rx="10" fill="#7c3aed"/>
+    <text x="308" y="110" text-anchor="middle" fill="#ffffff">Claude</text>
+
+    <polygon points="402,104 418,96 418,112" fill="#6b7c8f"/>
+
+    <rect x="432" y="78" width="180" height="52" rx="10" fill="#0d9488"/>
+    <text x="522" y="110" text-anchor="middle" fill="#ffffff">TestRail</text>
+
+    <polygon points="626,104 642,96 642,112" fill="#6b7c8f"/>
+
+    <rect x="656" y="78" width="280" height="52" rx="10" fill="#c2410c"/>
+    <text x="796" y="110" text-anchor="middle" fill="#ffffff">Playwright (optional)</text>
+  </g>
+</svg>
