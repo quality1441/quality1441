@@ -1,11 +1,9 @@
 <div align="center">
 
-<img src="assets/mgml-banner.png" alt="My Game My Life Productions" width="720" />
-
 # Mike · Software QA Engineer & Builder
 
-**Ship tools people can run.** Games, stream overlays, creator apps, and QA workflows.  
-AI coding agents accelerate the work. I still own architecture, tests, and what ships.
+**I ship tools people can run.** Games, game mods, stream overlays, creator apps, and QA workflows.  
+I use AI coding agents to accelerate my work but I still own architecture, tests, and what ships.
 
 [Site](https://mygamemylifeproductions.com/) · [GitHub](https://github.com/quality1441) · [Discord](https://qaulity.s.gy/github) · [YouTube](https://www.youtube.com/channel/UCt54IF_LhyLHAQbf1pB2BSA) · [Play Poolland](https://poolland.qaulity1441.workers.dev/)
 
