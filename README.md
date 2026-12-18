@@ -1,8 +1,8 @@
 # Mike · Software QA Engineer & Builder
 
-I ship tools end to end: desktop helpers, browser apps, game mods, live overlays, and small backends. My background is **software quality assurance**, so I care about reproducible installs, clear docs, and products people can actually run.
+I ship tools end to end: desktop helpers, browser games, game mods, live overlays, and small backends. My background is **software quality assurance**, so I care about reproducible installs, clear docs, and products people can actually run. I use **AI coding agents** to accelerate implementation and exploration, then apply the same QA bar I would on any teammate’s work.
 
-**Focus:** full-stack product work, creator tooling, Windows-first apps, and community-facing features for games and live streams.
+**Focus:** full-stack product work, browser games, creator tooling, Windows-first apps, and community-facing features for games and live streams.
 
 <p>
   <a href="https://mygamemylifeproductions.com/"><img src="https://img.shields.io/badge/Portfolio_site-MGML-111111?style=for-the-badge" alt="My Game My Life Productions" /></a>
@@ -24,6 +24,7 @@ I ship tools end to end: desktop helpers, browser apps, game mods, live overlays
 | **Full-stack range** | C# game mods and .NET servers, TypeScript/JS web apps, Python media and OBS tooling |
 | **Real users** | Stream overlays, challenge wheels, leaderboards, and mods used by players and creators |
 | **Ops literacy** | Cloudflare Workers + D1, GitHub Pages, PowerShell deploy scripts, Windows packaging |
+| **AI-accelerated delivery** | Use coding agents to draft, explore, and speed iteration while I own architecture, testing, and what ships |
 
 ---
 
@@ -34,11 +35,23 @@ I ship tools end to end: desktop helpers, browser apps, game mods, live overlays
 **Backend & data:** Cloudflare Workers · D1 · WebSockets · local HTTP services  
 **Media & creator stack:** ffmpeg · yt-dlp · faster-whisper · OBS WebSocket · Streamer.bot  
 **Delivery:** GitHub Pages · Vercel · Steam Workshop · Nexus Mods · release zips + installers  
-**Practices:** reverse-engineered game hooks (Harmony-style mods), config GUIs, docs-first setup, privacy-minded local processing
+**Practices:** reverse-engineered game hooks (Harmony-style mods), config GUIs, docs-first setup, privacy-minded local processing, AI-assisted implementation with human review
 
 ---
 
 ## Featured work
+
+### Latest: Poolland
+
+Browser 8-ball with silly cues, custom physics, and online rooms. My most recent full-stack game project.
+
+| | |
+|--|--|
+| **Repo** | [quality1441/poolland](https://github.com/quality1441/poolland) (private; walkthrough on request) |
+| **Stack** | TypeScript, Vite, Node WebSockets, Cloudflare Workers / Durable Objects for accounts and stats |
+| **Local play** | Hot-seat 8-ball: data-driven cues, aim prediction, english, pocket modes, table themes, audio, career stats |
+| **Online** | Room codes, server-authoritative sim/rules, deterministic reconciliation, Google sign-in + cloud progress |
+| **Craft** | Typed rules engine with tests, shared client/server physics, production-minded setup docs |
 
 ### Creator & media tools
 
@@ -78,22 +91,34 @@ Unofficial fan work for *Slay the Spire 2* (Mega Crit). Not affiliated with or e
 - **Local-first when it matters.** Creator media and stream tools keep files and tokens on the machine when possible.
 - **Docs are part of the product.** Setup guides, config GUIs, help pages, and install scripts ship with the feature.
 - **Own the loop.** Design, implement, test with real streams/games, patch from feedback, then package again.
+- **Use AI to go faster, not to skip judgment.** Coding agents help with scaffolding, refactors, research, and first drafts. I set the product goals, review diffs, write or tighten tests, and decide what is good enough to ship.
+
+---
+
+## AI as a force multiplier
+
+I treat AI the same way I treat any powerful tool in a QA-minded workflow: accelerate the boring and exploratory parts, keep humans accountable for quality.
+
+- **Accelerate:** boilerplate, UI variants, docs drafts, research across APIs, and multi-file refactors
+- **Pair on hard problems:** game rules, physics edge cases, WebSocket sync, packaging and install scripts
+- **Keep the bar:** I still verify behavior, catch regressions, and refuse “looks right” without a runnable check
+- **Product AI vs coding AI:** media features may use local models (for example Whisper) where they serve the user; agent help is for building the product, not a substitute for product sense
 
 ---
 
 ## Currently building
 
-- Expanding creator tooling (clipping, captions, stream kits) with clearer installs and feedback from early testers
+- **Poolland:** polish online play, accounts/stats, and cue progression toward a shareable public build
+- Expanding creator tooling (clipping, captions, stream kits) with clearer installs and early-tester feedback
 - Keeping STS2 mods and Spire Folio current as the game patches
-- Browser games and multiplayer experiments (for example Poolland: TypeScript rules/physics + WebSocket rooms)
 
 ---
 
 ## Exploring / learning in public
 
 - Deeper TypeScript product architecture (Vite apps, typed rules engines, authoritative multiplayer)
-- Edge backends (Workers, D1, share-card generation)
-- AI-assisted media pipelines used carefully (transcription and local inference, not “AI as the product”)
+- Edge backends (Workers, D1, Durable Objects, share-card generation)
+- Effective AI-assisted development: prompts, review habits, and when *not* to trust generated code
 
 Forks such as VoiceStudio / voicebox are reference explorations, not my primary portfolio pieces.
 
