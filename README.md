@@ -1,57 +1,110 @@
-# Hi, I'm Quality (Mike)
+# Mike · Software QA Engineer & Builder
 
-Software QA engineer, dad, and streamer. I build tools that make streams more engaging and game nights more fun, mostly around **Slay the Spire 2** and creator workflows.
+I ship tools end to end: desktop helpers, browser apps, game mods, live overlays, and small backends. My background is **software quality assurance**, so I care about reproducible installs, clear docs, and products people can actually run.
+
+**Focus:** full-stack product work, creator tooling, Windows-first apps, and community-facing features for games and live streams.
 
 <p>
-  <a href="https://www.twitch.tv/qaulitytv"><img src="https://img.shields.io/badge/Twitch-Live-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" /></a>
+  <a href="https://mygamemylifeproductions.com/"><img src="https://img.shields.io/badge/Portfolio_site-MGML-111111?style=for-the-badge" alt="My Game My Life Productions" /></a>
   <a href="https://www.youtube.com/channel/UCt54IF_LhyLHAQbf1pB2BSA"><img src="https://img.shields.io/badge/YouTube-QAulityTV-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="https://www.patreon.com/cw/Qaulity/membership"><img src="https://img.shields.io/badge/Patreon-Support-F96854?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon" /></a>
   <a href="https://qaulity.s.gy/github"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://mygamemylifeproductions.com/"><img src="https://img.shields.io/badge/MGML-Site-111111?style=for-the-badge" alt="My Game My Life" /></a>
+  <a href="https://www.patreon.com/cw/Qaulity/membership"><img src="https://img.shields.io/badge/Patreon-Support-F96854?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon" /></a>
 </p>
 
----
-
-## <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/fb0ad136e9eaa4297a1ab3440d88ecb7209f44a2/capsule_184x69.jpg" alt="Slay the Spire 2" height="28" /> Slay the Spire 2 mods
-
-| | Mod | What it does | Get it |
-|:--:|-----|----------------|--------|
-| <img src="https://images.steamusercontent.com/ugc/12304311772366732488/4A804A0A7C3A97BAE3A1E2E265A67893B9664991/?imw=64&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false" alt="" width="40" height="40" /> | **Mutations** | Custom Run modifier: permanent buffs and flaws before you climb | [![Steam](https://img.shields.io/badge/Steam-Workshop-171a21?logo=steam&logoColor=white)](https://steamcommunity.com/sharedfiles/filedetails/?id=3755226705) [![Nexus](https://img.shields.io/badge/Nexus-Mods-e3642e)](https://www.nexusmods.com/slaythespire2/mods/1318) |
-| <img src="https://images.steamusercontent.com/ugc/18114993793590204688/6A3C19FE0C88B0E5AF96978AE70254170CBC8363/?imw=64&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false" alt="" width="40" height="40" /> | **Infinite Ascent** | Keep climbing past Act 3 with escalating maps, bosses, and scorecards | [![Steam](https://img.shields.io/badge/Steam-Workshop-171a21?logo=steam&logoColor=white)](https://steamcommunity.com/sharedfiles/filedetails/?id=3775496400) [![Nexus](https://img.shields.io/badge/Nexus-Mods-e3642e)](https://www.nexusmods.com/slaythespire2/mods/1339) |
-| <img src="https://images.steamusercontent.com/ugc/17389109830638639184/023E31E332BD1665F73ED5AB46642500ABC5C541/?imw=64&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false" alt="" width="40" height="40" /> | **Safeguard Ascent** | Demo: ward-based climb built on Mutations (Steam only for now) | [![Steam](https://img.shields.io/badge/Steam-Workshop-171a21?logo=steam&logoColor=white)](https://steamcommunity.com/sharedfiles/filedetails/?id=3843944289) |
-| <img src="https://images.steamusercontent.com/ugc/15935507049597810210/4133B13248F529541D23B609E44CF281C111C4A0/?imw=64&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false" alt="" width="40" height="40" /> | **Neow's Workbench** | Debug / balance tools for STS2 (blocks Daily while enabled) | [![Steam](https://img.shields.io/badge/Steam-Workshop-171a21?logo=steam&logoColor=white)](https://steamcommunity.com/sharedfiles/filedetails/?id=3797147271) |
+[GitHub](https://github.com/quality1441) · [MGML](https://mygamemylifeproductions.com/) · [Discord](https://qaulity.s.gy/github) · [YouTube](https://www.youtube.com/channel/UCt54IF_LhyLHAQbf1pB2BSA)
 
 ---
 
-## Live apps
+## What I bring
 
-| | App | What it is | Try it |
-|:--:|-----|------------|--------|
-| <img src="assets/spindle-challenge-wheel.png" alt="" width="40" height="40" /> | **Spindle Challenge Wheel** | Random challenges for popular games | [![Open](https://img.shields.io/badge/Open-Live_app-2ea44f)](https://quality1441.github.io/challenge-wheel/) |
-| <img src="assets/spindle-stream-wheel.svg" alt="" width="40" height="40" /> | **Spindle Stream Wheel** | Viewer interaction wheel for streams | [![Open](https://img.shields.io/badge/Open-Live_app-2ea44f)](https://quality1441.github.io/spindle/) |
-| <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/fb0ad136e9eaa4297a1ab3440d88ecb7209f44a2/capsule_184x69.jpg" alt="STS2" height="28" /> | **Spire Folio** | Slay the Spire 2 art by game version | [![Open](https://img.shields.io/badge/Open-Live_app-2ea44f)](https://quality1441.github.io/spire-folio/) |
-| <img src="assets/60scc.svg" alt="" width="40" height="40" /> | **60 Second Clip Creator** | Cut long VODs into captioned Shorts | [![Open](https://img.shields.io/badge/Open-Live_app-2ea44f)](https://60scc.vercel.app/) |
-
----
-
-## Featured projects
-
-| Project | What it does |
-|---------|----------------|
-| <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/fb0ad136e9eaa4297a1ab3440d88ecb7209f44a2/capsule_184x69.jpg" alt="STS2" height="18" /> [**stream-the-spire**](https://github.com/quality1441/stream-the-spire) | Live card, relic, and potion toasts for STS2 streams (mod + OBS overlay) |
-| <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/fb0ad136e9eaa4297a1ab3440d88ecb7209f44a2/capsule_184x69.jpg" alt="STS2" height="18" /> [**spire-folio**](https://github.com/quality1441/spire-folio) | Versioned STS2 images for overlays and editing |
-| [**quality-stream-kit**](https://github.com/quality1441/quality-stream-kit) | Local OBS kit: chat, Streamer.bot alerts, rewards, music |
+| Area | How it shows up in my work |
+|------|----------------------------|
+| **QA mindset** | Debug tooling, operator dashboards, local-first installs, explicit test seats and feedback loops |
+| **Product ownership** | Idea → ship → docs → Steam Workshop / Nexus / GitHub Pages / Vercel |
+| **Full-stack range** | C# game mods and .NET servers, TypeScript/JS web apps, Python media and OBS tooling |
+| **Real users** | Stream overlays, challenge wheels, leaderboards, and mods used by players and creators |
+| **Ops literacy** | Cloudflare Workers + D1, GitHub Pages, PowerShell deploy scripts, Windows packaging |
 
 ---
 
-## Right now
+## Skills in practice
 
-- Shipping stream tooling people can actually run locally
-- Growing STS2 mods on Steam Workshop and Nexus
-- Keeping Spire Folio current as stable patches land
+**Languages:** C# · TypeScript · JavaScript · Python · HTML/CSS · PowerShell  
+**Platforms & runtimes:** .NET · Node.js · Vite · browser static sites · Windows desktop helpers  
+**Backend & data:** Cloudflare Workers · D1 · WebSockets · local HTTP services  
+**Media & creator stack:** ffmpeg · yt-dlp · faster-whisper · OBS WebSocket · Streamer.bot  
+**Delivery:** GitHub Pages · Vercel · Steam Workshop · Nexus Mods · release zips + installers  
+**Practices:** reverse-engineered game hooks (Harmony-style mods), config GUIs, docs-first setup, privacy-minded local processing
 
 ---
 
-## Disclaimer
+## Featured work
 
-_Slay the Spire 2_ and related assets belong to Mega Crit Games. These projects are unofficial fan tools and are not affiliated with or endorsed by Mega Crit.
+### Creator & media tools
+
+| Project | Stack | Outcome |
+|---------|-------|---------|
+| **[60 Second Clip Creator](https://60scc.vercel.app/)** | TypeScript, Python, ffmpeg, Whisper | Local Windows Shorts pipeline: download, transcribe, caption, 9:16 export, early-access product site on Vercel |
+| **[Quality Stream Kit](https://github.com/quality1441/quality-stream-kit)** | Python, JS, OBS, Streamer.bot | Local OBS starter kit: combined Twitch/YouTube chat, alerts, rewards, ending credits, config GUI |
+| **[Stream the Spire](https://github.com/quality1441/stream-the-spire)** | C#, .NET, HTML/JS overlay | Live card/relic/potion toasts for Slay the Spire 2 streams (game mod + local server + OBS browser source) |
+
+### Live web apps (GitHub Pages)
+
+| App | Live demo | What it demonstrates |
+|-----|-----------|----------------------|
+| <img src="assets/spindle-challenge-wheel.png" alt="" width="28" height="28" /> **Spindle Challenge Wheel** | [Open](https://quality1441.github.io/challenge-wheel/) | Multi-game challenge catalog, daily UTC draws, OBS-friendly static site, Discord automation tooling |
+| <img src="assets/spindle-stream-wheel.svg" alt="" width="28" height="28" /> **Spindle Stream Wheel** | [Open](https://quality1441.github.io/spindle/) | Transparent OBS overlay, wheel/card/deck views, localStorage sets |
+| **Spire Folio** | [Open](https://quality1441.github.io/spire-folio/) | Versioned Slay the Spire 2 image catalog for overlays and editors |
+| **Infinite Ascent Leaderboard** | [Open](https://quality1441.github.io/infinite-ascent-leaderboard/) | Public boards + Cloudflare Worker API, D1 storage, share cards with OG previews |
+| **Mutations Scorecard** | [Repo](https://github.com/quality1441/mutations-scorecard) | Compare mutation loadouts and ascent runs in the browser |
+
+### Game mods (shipped to players)
+
+Unofficial fan work for *Slay the Spire 2* (Mega Crit). Not affiliated with or endorsed by Mega Crit.
+
+| Mod | Role | Get it |
+|-----|------|--------|
+| **Mutations** | Custom Run modifier: permanent buffs and flaws | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3755226705) · [Nexus](https://www.nexusmods.com/slaythespire2/mods/1318) |
+| **Infinite Ascent** | Continue past Act 3 with escalating maps and scoring | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3775496400) · [Nexus](https://www.nexusmods.com/slaythespire2/mods/1339) |
+| **Safeguard Ascent** | Ward-based climb demo built on Mutations | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3843944289) |
+| **Neow's Workbench** | Debug and balance tools for STS2 | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3797147271) |
+| **Hidden Map** / **Rolling Boulder → Potato** | Smaller public C# mod samples | [hidden-map](https://github.com/quality1441/sts2-hidden-map) · [potato](https://github.com/quality1441/sts2-rolling-boulder-to-potato) |
+
+---
+
+## How I work
+
+- **Ship something runnable.** Prefer a Pages site, Workshop build, or Windows helper over a slide deck.
+- **Local-first when it matters.** Creator media and stream tools keep files and tokens on the machine when possible.
+- **Docs are part of the product.** Setup guides, config GUIs, help pages, and install scripts ship with the feature.
+- **Own the loop.** Design, implement, test with real streams/games, patch from feedback, then package again.
+
+---
+
+## Currently building
+
+- Expanding creator tooling (clipping, captions, stream kits) with clearer installs and feedback from early testers
+- Keeping STS2 mods and Spire Folio current as the game patches
+- Browser games and multiplayer experiments (for example Poolland: TypeScript rules/physics + WebSocket rooms)
+
+---
+
+## Exploring / learning in public
+
+- Deeper TypeScript product architecture (Vite apps, typed rules engines, authoritative multiplayer)
+- Edge backends (Workers, D1, share-card generation)
+- AI-assisted media pipelines used carefully (transcription and local inference, not “AI as the product”)
+
+Forks such as VoiceStudio / voicebox are reference explorations, not my primary portfolio pieces.
+
+---
+
+## Contact
+
+Open to **software engineering**, **QA automation**, and **full-stack / tooling** roles where shipping real products matters.
+
+- Site: [mygamemylifeproductions.com](https://mygamemylifeproductions.com/)
+- GitHub: [github.com/quality1441](https://github.com/quality1441)
+- Discord: [qaulity.s.gy/github](https://qaulity.s.gy/github)
+
+Selected private repositories and walkthroughs available on request.
