@@ -19,11 +19,11 @@ I ship tools end to end: desktop helpers, browser games, game mods, live overlay
 
 | Area | How it shows up in my work |
 |------|----------------------------|
-| **QA mindset** | Debug tooling, operator dashboards, local-first installs, explicit test seats and feedback loops |
-| **Product ownership** | Idea → ship → docs → Steam Workshop / Nexus / GitHub Pages / Vercel |
+| **QA mindset** | Debug tooling, operator dashboards, local-first installs, human-gated TestRail writes, explicit test seats and feedback loops |
+| **Product ownership** | Idea → ship → docs → Steam Workshop / Nexus / GitHub Pages / Vercel / Cloudflare |
 | **Full-stack range** | C# game mods and .NET servers, TypeScript/JS web apps, Python media and OBS tooling |
 | **Real users** | Stream overlays, challenge wheels, leaderboards, and mods used by players and creators |
-| **Ops literacy** | Cloudflare Workers + D1, GitHub Pages, PowerShell deploy scripts, Windows packaging |
+| **Ops literacy** | Cloudflare Workers + D1 + Durable Objects, GitHub Pages, PowerShell deploy scripts, Windows packaging |
 | **Auth & identity** | Google sign-in and OAuth wired across web apps, Workers, and creator tools (with guest paths when useful) |
 | **AI-accelerated delivery** | Use coding agents to draft, explore, and speed iteration while I own architecture, testing, and what ships |
 
@@ -35,8 +35,9 @@ I ship tools end to end: desktop helpers, browser games, game mods, live overlay
 **Platforms & runtimes:** .NET · Node.js · Vite · Next.js · browser static sites · Windows desktop helpers  
 **Backend & data:** Cloudflare Workers · D1 · Durable Objects · WebSockets · local HTTP services  
 **Auth:** Google Identity Services · OAuth 2.0 (web clients) · ID-token verify via JWKS · session cookies · YouTube Data API OAuth  
+**QA toolchain:** Jira · TestRail · Playwright · Claude plugins / skills · human-in-the-loop importers  
 **Media & creator stack:** ffmpeg · yt-dlp · faster-whisper · OBS WebSocket · Streamer.bot · Discord webhooks/bots  
-**Delivery:** GitHub Pages · Vercel · Steam Workshop · Nexus Mods · release zips + installers  
+**Delivery:** GitHub Pages · Vercel · Cloudflare Workers · Steam Workshop · Nexus Mods · release zips + installers  
 **Practices:** reverse-engineered game hooks (Harmony-style mods), config GUIs, docs-first setup, privacy-minded local processing, AI-assisted implementation with human review
 
 ---
@@ -47,19 +48,34 @@ I ship tools end to end: desktop helpers, browser games, game mods, live overlay
 
 Browser 8-ball with silly cues, custom physics, and online rooms. My most recent full-stack game project.
 
+**Play:** [poolland.qaulity1441.workers.dev](https://poolland.qaulity1441.workers.dev/)
+
 | | |
 |--|--|
-| **Repo** | [quality1441/poolland](https://github.com/quality1441/poolland) (private; walkthrough on request) |
-| **Stack** | TypeScript, Vite, Node WebSockets, Cloudflare Workers / Durable Objects for accounts and stats |
-| **Local play** | Hot-seat 8-ball: data-driven cues, aim prediction, english, pocket modes, table themes, audio, career stats |
-| **Online** | Room codes, server-authoritative sim/rules, deterministic reconciliation, Google sign-in + cloud progress |
-| **Craft** | Typed rules engine with tests, shared client/server physics, production-minded setup docs |
+| **Live** | Hot-seat and online room codes on Cloudflare (static assets + Durable Object room server) |
+| **Stack** | TypeScript, Vite, WebSockets, Cloudflare Workers / Durable Objects for rooms, accounts, and stats |
+| **Play** | Data-driven cues, aim prediction, english, pocket modes, table themes, Poolside Radio, career stats |
+| **Online** | Server-authoritative sim/rules, deterministic reconciliation, Google sign-in + cloud progress |
+| **Craft** | Typed rules engine with tests, shared client/server physics, production deploy docs |
+
+### QA Autopilot (in progress)
+
+End-to-end **QA engineer workflow** that connects **Jira → Claude → TestRail → Playwright**, with a person confirming every write to TestRail.
+
+| Piece | Role |
+|-------|------|
+| **Claude plugin** | Watches “ready for testing” tickets, drafts cases from ticket + team scoping rules, packages CSV / run file / PDF |
+| **Monitor task** | Scheduled read-only Jira watcher (no auto-comments, transitions, or TestRail writes) |
+| **Local TestRail importer** | Preview screen, then create cases and a run only after human confirm |
+| **Optional analytics** | Score cases for automation worthiness; draft Playwright UI tests for the best candidates |
+
+Design principles: drafts stay drafts until a tester runs them with evidence; settings are blank/sanitized for each org; AI accelerates the repeatable middle of QA work without removing judgment.
 
 ### In progress: lightweight VTuber tool
 
 Building a **lighter-weight VTuber / avatar streaming option** aimed at smaller content creators who find common VTuber stacks too heavy for their machines or workflows. Goal: keep the useful tracking and OBS-friendly output, drop the bloat, and stay practical on modest PCs.
 
-Status: active development (private for now). Demo and repo links will land here when there is something others can run.
+Status: active development. Public demo link will be added when there is a build others can run.
 
 ### Creator & media tools
 
@@ -69,10 +85,11 @@ Status: active development (private for now). Demo and repo links will land here
 | **[Quality Stream Kit](https://github.com/quality1441/quality-stream-kit)** | Python, JS, OBS, Streamer.bot | Local OBS starter kit: combined Twitch/YouTube chat, alerts, rewards, ending credits, config GUI |
 | **[Stream the Spire](https://github.com/quality1441/stream-the-spire)** | C#, .NET, HTML/JS overlay | Live card/relic/potion toasts for Slay the Spire 2 streams (game mod + local server + OBS browser source) |
 
-### Live web apps (GitHub Pages)
+### Live web apps
 
 | App | Live demo | What it demonstrates |
 |-----|-----------|----------------------|
+| **Poolland** | [Open](https://poolland.qaulity1441.workers.dev/) | Silly-cue 8-ball, online rooms, Google auth, Cloudflare Workers + Durable Objects |
 | <img src="assets/spindle-challenge-wheel.png" alt="" width="28" height="28" /> **Spindle Challenge Wheel** | [Open](https://quality1441.github.io/challenge-wheel/) | Multi-game challenges, daily UTC draws, Google sign-in + synced settings via Worker, Discord daily posts, OBS-friendly static site |
 | <img src="assets/spindle-stream-wheel.svg" alt="" width="28" height="28" /> **Spindle Stream Wheel** | [Open](https://quality1441.github.io/spindle/) | Transparent OBS overlay, wheel/card/deck views, localStorage sets |
 | **Spire Folio** | [Open](https://quality1441.github.io/spire-folio/) | Versioned Slay the Spire 2 image catalog for overlays and editors |
@@ -101,7 +118,7 @@ I reuse a familiar Google identity pattern so accounts stay consistent for creat
 |---------|---------------------|
 | **Challenge Wheel** | Google Identity Services → Worker verifies ID tokens (JWKS) → session cookie → per-user settings sync |
 | **60 Second Clip Creator / Cutline** | Google continue / sign-in for the web app; separate YouTube OAuth for upload |
-| **Poolland** | Google Sign-In on setup (GIS), guest names always available; cloud progress / Durable Objects path |
+| **Poolland** | Google Sign-In on [the live game](https://poolland.qaulity1441.workers.dev/), guest names always available; cloud progress / Durable Objects path |
 | **Infinite Ascent Leaderboard** | Allowlisted Google accounts for the operator audit dashboard (no Firebase) |
 
 Guests still work where the product should stay frictionless. Secrets stay off the client; public OAuth client IDs and server-side verification where it matters.
@@ -143,8 +160,9 @@ I treat AI the same way I treat any powerful tool in a QA-minded workflow: accel
 
 ## Currently building
 
+- **QA Autopilot:** deepen the Jira → Claude → TestRail → Playwright loop with safer defaults and clearer install docs
 - **Lightweight VTuber replacement:** lower-overhead avatar streaming for smaller creators who cannot spare a full heavyweight VTuber stack while gaming or producing
-- **Poolland:** polish online play, accounts/stats, and cue progression toward a shareable public build
+- **Poolland:** keep [the live build](https://poolland.qaulity1441.workers.dev/) improving (online play, accounts/stats, cue progression)
 - Expanding creator tooling (clipping, captions, stream kits) with clearer installs and early-tester feedback
 - Keeping STS2 mods and Spire Folio current as the game patches
 
@@ -152,6 +170,7 @@ I treat AI the same way I treat any powerful tool in a QA-minded workflow: accel
 
 ## Exploring / learning in public
 
+- AI inside real QA processes (Jira, TestRail, Playwright) with human gates on every write
 - Performance-minded realtime apps (tracking, overlays, games) that stay usable on modest hardware
 - Deeper TypeScript product architecture (Vite apps, typed rules engines, authoritative multiplayer)
 - Edge backends (Workers, D1, Durable Objects, share-card generation)
@@ -168,5 +187,4 @@ Open to **software engineering**, **QA automation**, and **full-stack / tooling*
 - Site: [mygamemylifeproductions.com](https://mygamemylifeproductions.com/)
 - GitHub: [github.com/quality1441](https://github.com/quality1441)
 - Discord: [qaulity.s.gy/github](https://qaulity.s.gy/github)
-
-Selected private repositories and walkthroughs available on request.
+- Play Poolland: [poolland.qaulity1441.workers.dev](https://poolland.qaulity1441.workers.dev/)
