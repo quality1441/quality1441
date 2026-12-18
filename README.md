@@ -2,7 +2,7 @@
 
 Software QA engineer, dad, and builder. I make tools I actually use on stream and in QA work: games, mods, overlays, creator apps, and workflows that cut busywork without skipping human judgment.
 
-I use AI coding agents to move faster. I still decide the architecture, run the checks, and own what ships.
+I use AI coding agents (Claude, Cursor, and OpenCode) to move faster. I still decide the architecture, run the checks, and own what ships.
 
 <p>
   <a href="https://www.twitch.tv/qaulitytv"><img src="https://img.shields.io/badge/Twitch-Live-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" /></a>
@@ -236,6 +236,7 @@ Secrets and API keys stay on the server or on your machine for local tools. They
 <td width="50%" valign="top">
 
 ### Using AI
+- Day to day: **Claude**, **Cursor**, and **OpenCode**
 - Agents help with drafts, refactors, research, and first passes
 - I still review the diff and verify behavior
 - "Looks right" is not done
