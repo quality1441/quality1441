@@ -2,7 +2,7 @@
 
 I ship tools end to end: desktop helpers, browser games, game mods, live overlays, and small backends. My background is **software quality assurance**, so I care about reproducible installs, clear docs, and products people can actually run. I use **AI coding agents** to accelerate implementation and exploration, then apply the same QA bar I would on any teammate’s work.
 
-**Focus:** full-stack product work, browser games, creator tooling, Windows-first apps, and community-facing features for games and live streams.
+**Focus:** full-stack product work, browser games, creator tooling, lightweight streaming tools for smaller creators, Windows-first apps, and community-facing features for games and live streams.
 
 <p>
   <a href="https://mygamemylifeproductions.com/"><img src="https://img.shields.io/badge/Portfolio_site-MGML-111111?style=for-the-badge" alt="My Game My Life Productions" /></a>
@@ -52,6 +52,12 @@ Browser 8-ball with silly cues, custom physics, and online rooms. My most recent
 | **Local play** | Hot-seat 8-ball: data-driven cues, aim prediction, english, pocket modes, table themes, audio, career stats |
 | **Online** | Room codes, server-authoritative sim/rules, deterministic reconciliation, Google sign-in + cloud progress |
 | **Craft** | Typed rules engine with tests, shared client/server physics, production-minded setup docs |
+
+### In progress: lightweight VTuber tool
+
+Building a **lighter-weight VTuber / avatar streaming option** aimed at smaller content creators who find common VTuber stacks too heavy for their machines or workflows. Goal: keep the useful tracking and OBS-friendly output, drop the bloat, and stay practical on modest PCs.
+
+Status: active development (private for now). Demo and repo links will land here when there is something others can run.
 
 ### Creator & media tools
 
@@ -108,6 +114,7 @@ I treat AI the same way I treat any powerful tool in a QA-minded workflow: accel
 
 ## Currently building
 
+- **Lightweight VTuber replacement:** lower-overhead avatar streaming for smaller creators who cannot spare a full heavyweight VTuber stack while gaming or producing
 - **Poolland:** polish online play, accounts/stats, and cue progression toward a shareable public build
 - Expanding creator tooling (clipping, captions, stream kits) with clearer installs and early-tester feedback
 - Keeping STS2 mods and Spire Folio current as the game patches
@@ -116,6 +123,7 @@ I treat AI the same way I treat any powerful tool in a QA-minded workflow: accel
 
 ## Exploring / learning in public
 
+- Performance-minded realtime apps (tracking, overlays, games) that stay usable on modest hardware
 - Deeper TypeScript product architecture (Vite apps, typed rules engines, authoritative multiplayer)
 - Edge backends (Workers, D1, Durable Objects, share-card generation)
 - Effective AI-assisted development: prompts, review habits, and when *not* to trust generated code
