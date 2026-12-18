@@ -71,14 +71,47 @@ Lower-overhead avatar streaming for **smaller creators** who cannot spare a heav
 
 ## Live apps
 
-| App | Link | Notes |
-|-----|------|-------|
-| <img src="assets/poolland-logo.svg" alt="" height="20" /> **Poolland** | [Play](https://poolland.qaulity1441.workers.dev/) | Silly-cue 8-ball · online rooms |
-| <img src="assets/spindle-challenge-wheel.png" alt="" height="20" /> **Challenge Wheel** | [Open](https://quality1441.github.io/challenge-wheel/) | Game challenges · Google sync |
-| <img src="assets/spindle-stream-wheel.svg" alt="" height="20" /> **Stream Wheel** | [Open](https://quality1441.github.io/spindle/) | Transparent OBS overlay |
-| <img src="assets/60scc.svg" alt="" height="20" /> **60 Second Clip Creator** | [Open](https://60scc.vercel.app/) | Local Shorts · captions · YouTube OAuth |
-| <img src="assets/sts2-capsule.jpg" alt="" height="18" /> **Spire Folio** | [Open](https://quality1441.github.io/spire-folio/) | STS2 art by game version |
-| <img src="assets/mod-infinite-ascent.jpg" alt="" height="20" /> **Infinite Ascent boards** | [Open](https://quality1441.github.io/infinite-ascent-leaderboard/) | Worker + D1 · OG share cards |
+<table>
+<thead>
+<tr>
+<th align="left" width="28%">App</th>
+<th align="left" width="22%">Try it</th>
+<th align="left" width="50%">What you get</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img src="assets/poolland-logo.svg" alt="" height="20" /> <strong>Poolland</strong></td>
+<td><a href="https://poolland.qaulity1441.workers.dev/">Play</a></td>
+<td>Silly-cue 8-ball with hot-seat and online room codes</td>
+</tr>
+<tr>
+<td><img src="assets/spindle-challenge-wheel.png" alt="" height="20" /> <strong>Challenge Wheel</strong></td>
+<td><a href="https://quality1441.github.io/challenge-wheel/">Open</a></td>
+<td>Multi-game challenge spins, daily UTC draws, Google settings sync</td>
+</tr>
+<tr>
+<td><img src="assets/spindle-stream-wheel.svg" alt="" height="20" /> <strong>Stream Wheel</strong></td>
+<td><a href="https://quality1441.github.io/spindle/">Open</a></td>
+<td>Transparent OBS overlay with wheel / card / deck views</td>
+</tr>
+<tr>
+<td><img src="assets/60scc.svg" alt="" height="20" /> <strong>60 Second Clip Creator</strong></td>
+<td><a href="https://60scc.vercel.app/">Open</a></td>
+<td>Local Shorts pipeline with captions and YouTube OAuth upload</td>
+</tr>
+<tr>
+<td><img src="assets/sts2-capsule.jpg" alt="" height="18" /> <strong>Spire Folio</strong></td>
+<td><a href="https://quality1441.github.io/spire-folio/">Open</a></td>
+<td>Slay the Spire 2 art catalog by game version</td>
+</tr>
+<tr>
+<td><img src="assets/mod-infinite-ascent.jpg" alt="" height="20" /> <strong>Infinite Ascent Leaderboards</strong></td>
+<td><a href="https://quality1441.github.io/infinite-ascent-leaderboard/">Open</a></td>
+<td>Public top boards, share cards, Worker + D1 backend for Infinite Ascent runs</td>
+</tr>
+</tbody>
+</table>
 
 **Also public:** [Quality Stream Kit](https://github.com/quality1441/quality-stream-kit) · [Stream the Spire](https://github.com/quality1441/stream-the-spire) · [Mutations Scorecard](https://github.com/quality1441/mutations-scorecard)
 
@@ -88,13 +121,13 @@ Lower-overhead avatar streaming for **smaller creators** who cannot spare a heav
 
 Unofficial fan tools. Not affiliated with or endorsed by Mega Crit.
 
-| | Mod | Get it |
-|:--:|-----|--------|
-| <img src="assets/mod-mutations.jpg" alt="" width="32" height="32" /> | **Mutations** | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3755226705) · [Nexus](https://www.nexusmods.com/slaythespire2/mods/1318) |
-| <img src="assets/mod-infinite-ascent.jpg" alt="" width="32" height="32" /> | **Infinite Ascent** | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3775496400) · [Nexus](https://www.nexusmods.com/slaythespire2/mods/1339) |
-| <img src="assets/sts2-capsule.jpg" alt="" height="20" /> | **Safeguard Ascent** | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3843944289) |
-| <img src="assets/sts2-capsule.jpg" alt="" height="20" /> | **Neow's Workbench** | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3797147271) |
-| | **Samples** | [Hidden Map](https://github.com/quality1441/sts2-hidden-map) · [Potato boulder](https://github.com/quality1441/sts2-rolling-boulder-to-potato) |
+| | Mod | Notes | Get it |
+|:--:|-----|-------|--------|
+| <img src="assets/mod-mutations.jpg" alt="" width="32" height="32" /> | **Mutations** | Custom Run modifier: permanent buffs and flaws | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3755226705) · [Nexus](https://www.nexusmods.com/slaythespire2/mods/1318) |
+| <img src="assets/mod-infinite-ascent.jpg" alt="" width="32" height="32" /> | **Infinite Ascent** | Climb past Act 3 · **3,000+ unique users** · [public leaderboards](https://quality1441.github.io/infinite-ascent-leaderboard/) | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3775496400) · [Nexus](https://www.nexusmods.com/slaythespire2/mods/1339) |
+| <img src="assets/sts2-capsule.jpg" alt="" height="20" /> | **Safeguard Ascent** | Ward-based climb demo on Mutations | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3843944289) |
+| <img src="assets/sts2-capsule.jpg" alt="" height="20" /> | **Neow's Workbench** | Debug / balance tools | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3797147271) |
+| | **Samples** | Smaller public C# mods | [Hidden Map](https://github.com/quality1441/sts2-hidden-map) · [Potato boulder](https://github.com/quality1441/sts2-rolling-boulder-to-potato) |
 
 ---
 
