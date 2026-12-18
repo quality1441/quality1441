@@ -63,7 +63,19 @@ Multi-game challenge spins for OBS / browsers.
 
 ---
 
-### 4) Lightweight VTuber tool · in progress
+### 4) Stream the Spire · STS2 stream overlay
+
+Live card, relic, and potion toasts for **Slay the Spire 2** streams. Game mod talks to a local server; OBS shows a transparent browser overlay.
+
+| | |
+|--|--|
+| **Repo** | [github.com/quality1441/stream-the-spire](https://github.com/quality1441/stream-the-spire) |
+| **Stack** | C# · .NET local server · HTML/JS OBS overlay |
+| **Highlights** | Image/text toast modes · layout config · Windows release zip |
+
+---
+
+### 5) Lightweight VTuber tool · in progress
 
 Lower-overhead avatar streaming for **smaller creators** who cannot spare a heavyweight VTuber stack while gaming or producing. Public demo link lands here when a runnable build is ready.
 
@@ -110,10 +122,15 @@ Lower-overhead avatar streaming for **smaller creators** who cannot spare a heav
 <td><a href="https://quality1441.github.io/infinite-ascent-leaderboard/">Open</a></td>
 <td>Public top boards, share cards, Worker + D1 backend for Infinite Ascent runs</td>
 </tr>
+<tr>
+<td><img src="assets/sts2-capsule.jpg" alt="" height="18" /> <strong>Stream the Spire</strong></td>
+<td><a href="https://github.com/quality1441/stream-the-spire">GitHub</a></td>
+<td>STS2 card / relic / potion toasts for OBS (mod + local server + overlay)</td>
+</tr>
 </tbody>
 </table>
 
-**Also public:** [Quality Stream Kit](https://github.com/quality1441/quality-stream-kit) · [Stream the Spire](https://github.com/quality1441/stream-the-spire) · [Mutations Scorecard](https://github.com/quality1441/mutations-scorecard)
+**Also public:** [Quality Stream Kit](https://github.com/quality1441/quality-stream-kit) · [Mutations Scorecard](https://github.com/quality1441/mutations-scorecard)
 
 ---
 
@@ -167,12 +184,12 @@ Unofficial fan tools. Not affiliated with or endorsed by Mega Crit.
 
 | Product | Pattern |
 |---------|---------|
-| **Challenge Wheel** | GIS → Worker JWKS verify → session → settings sync |
-| **60scc / Cutline** | Google sign-in + separate YouTube upload OAuth |
-| **Poolland** | Google on [live game](https://poolland.qaulity1441.workers.dev/); guests always allowed |
-| **Infinite Ascent** | Allowlisted Google operator dashboard (no Firebase) |
+| **Challenge Wheel** | Sign in with Google, then your settings sync through a Worker |
+| **60scc / Cutline** | Google sign-in for the app; separate Google/YouTube login to upload |
+| **Poolland** | Optional Google on [the live game](https://poolland.qaulity1441.workers.dev/); you can still play without an account |
+| **Infinite Ascent** | Operator dashboard only for allowlisted Google accounts |
 
-Secrets stay off the client. Guests remain available where friction would kill the product.
+API keys and client secrets stay on the server (or on your PC for local tools). Browser pages do not embed them. Sign-in is optional for play and casual use; it is required only when sync, upload, or admin access needs it.
 
 ---
 
