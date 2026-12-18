@@ -24,6 +24,7 @@ I ship tools end to end: desktop helpers, browser games, game mods, live overlay
 | **Full-stack range** | C# game mods and .NET servers, TypeScript/JS web apps, Python media and OBS tooling |
 | **Real users** | Stream overlays, challenge wheels, leaderboards, and mods used by players and creators |
 | **Ops literacy** | Cloudflare Workers + D1, GitHub Pages, PowerShell deploy scripts, Windows packaging |
+| **Auth & identity** | Google sign-in and OAuth wired across web apps, Workers, and creator tools (with guest paths when useful) |
 | **AI-accelerated delivery** | Use coding agents to draft, explore, and speed iteration while I own architecture, testing, and what ships |
 
 ---
@@ -31,9 +32,10 @@ I ship tools end to end: desktop helpers, browser games, game mods, live overlay
 ## Skills in practice
 
 **Languages:** C# · TypeScript · JavaScript · Python · HTML/CSS · PowerShell  
-**Platforms & runtimes:** .NET · Node.js · Vite · browser static sites · Windows desktop helpers  
-**Backend & data:** Cloudflare Workers · D1 · WebSockets · local HTTP services  
-**Media & creator stack:** ffmpeg · yt-dlp · faster-whisper · OBS WebSocket · Streamer.bot  
+**Platforms & runtimes:** .NET · Node.js · Vite · Next.js · browser static sites · Windows desktop helpers  
+**Backend & data:** Cloudflare Workers · D1 · Durable Objects · WebSockets · local HTTP services  
+**Auth:** Google Identity Services · OAuth 2.0 (web clients) · ID-token verify via JWKS · session cookies · YouTube Data API OAuth  
+**Media & creator stack:** ffmpeg · yt-dlp · faster-whisper · OBS WebSocket · Streamer.bot · Discord webhooks/bots  
 **Delivery:** GitHub Pages · Vercel · Steam Workshop · Nexus Mods · release zips + installers  
 **Practices:** reverse-engineered game hooks (Harmony-style mods), config GUIs, docs-first setup, privacy-minded local processing, AI-assisted implementation with human review
 
@@ -63,7 +65,7 @@ Status: active development (private for now). Demo and repo links will land here
 
 | Project | Stack | Outcome |
 |---------|-------|---------|
-| **[60 Second Clip Creator](https://60scc.vercel.app/)** | TypeScript, Python, ffmpeg, Whisper | Local Windows Shorts pipeline: download, transcribe, caption, 9:16 export, early-access product site on Vercel |
+| **[60 Second Clip Creator](https://60scc.vercel.app/)** | TypeScript, Python, ffmpeg, Whisper | Local Windows Shorts pipeline: download, transcribe, caption, 9:16 export; Google sign-in + YouTube OAuth upload; early-access site on Vercel |
 | **[Quality Stream Kit](https://github.com/quality1441/quality-stream-kit)** | Python, JS, OBS, Streamer.bot | Local OBS starter kit: combined Twitch/YouTube chat, alerts, rewards, ending credits, config GUI |
 | **[Stream the Spire](https://github.com/quality1441/stream-the-spire)** | C#, .NET, HTML/JS overlay | Live card/relic/potion toasts for Slay the Spire 2 streams (game mod + local server + OBS browser source) |
 
@@ -71,10 +73,10 @@ Status: active development (private for now). Demo and repo links will land here
 
 | App | Live demo | What it demonstrates |
 |-----|-----------|----------------------|
-| <img src="assets/spindle-challenge-wheel.png" alt="" width="28" height="28" /> **Spindle Challenge Wheel** | [Open](https://quality1441.github.io/challenge-wheel/) | Multi-game challenge catalog, daily UTC draws, OBS-friendly static site, Discord automation tooling |
+| <img src="assets/spindle-challenge-wheel.png" alt="" width="28" height="28" /> **Spindle Challenge Wheel** | [Open](https://quality1441.github.io/challenge-wheel/) | Multi-game challenges, daily UTC draws, Google sign-in + synced settings via Worker, Discord daily posts, OBS-friendly static site |
 | <img src="assets/spindle-stream-wheel.svg" alt="" width="28" height="28" /> **Spindle Stream Wheel** | [Open](https://quality1441.github.io/spindle/) | Transparent OBS overlay, wheel/card/deck views, localStorage sets |
 | **Spire Folio** | [Open](https://quality1441.github.io/spire-folio/) | Versioned Slay the Spire 2 image catalog for overlays and editors |
-| **Infinite Ascent Leaderboard** | [Open](https://quality1441.github.io/infinite-ascent-leaderboard/) | Public boards + Cloudflare Worker API, D1 storage, share cards with OG previews |
+| **Infinite Ascent Leaderboard** | [Open](https://quality1441.github.io/infinite-ascent-leaderboard/) | Public boards + Worker/D1 API, OG share cards, Google-gated operator dashboard (allowlisted emails) |
 | **Mutations Scorecard** | [Repo](https://github.com/quality1441/mutations-scorecard) | Compare mutation loadouts and ascent runs in the browser |
 
 ### Game mods (shipped to players)
@@ -91,10 +93,37 @@ Unofficial fan work for *Slay the Spire 2* (Mega Crit). Not affiliated with or e
 
 ---
 
+## Google auth across products
+
+I reuse a familiar Google identity pattern so accounts stay consistent for creators and operators:
+
+| Project | How Google shows up |
+|---------|---------------------|
+| **Challenge Wheel** | Google Identity Services → Worker verifies ID tokens (JWKS) → session cookie → per-user settings sync |
+| **60 Second Clip Creator / Cutline** | Google continue / sign-in for the web app; separate YouTube OAuth for upload |
+| **Poolland** | Google Sign-In on setup (GIS), guest names always available; cloud progress / Durable Objects path |
+| **Infinite Ascent Leaderboard** | Allowlisted Google accounts for the operator audit dashboard (no Firebase) |
+
+Guests still work where the product should stay frictionless. Secrets stay off the client; public OAuth client IDs and server-side verification where it matters.
+
+---
+
+## Other details that matter for hiring
+
+- **OBS-first UX:** transparent overlays, local `127.0.0.1` servers, Streamer.bot packs, and docs written for real stream setups
+- **Combined chat:** Twitch and YouTube in one on-stream surface (Quality Stream Kit)
+- **Community ops:** Discord daily challenge automation, Steam Workshop + Nexus release paths, early-access tester seats with feedback expectations
+- **Windows packaging:** installers, helpers, PowerShell/cmd launchers, and “run it on your PC” product shapes
+- **Edge stack:** Workers, D1, Durable Objects, OG image/share cards for social unfurls
+- **Family studio:** [My Game, My Life Productions](https://mygamemylifeproductions.com/) sites and channels (gaming, outdoors, reviews) as the distribution side of the same builder habit
+
+---
+
 ## How I work
 
 - **Ship something runnable.** Prefer a Pages site, Workshop build, or Windows helper over a slide deck.
 - **Local-first when it matters.** Creator media and stream tools keep files and tokens on the machine when possible.
+- **Auth without locking people out.** Google for sync, uploads, and operator gates; guests where play should stay easy.
 - **Docs are part of the product.** Setup guides, config GUIs, help pages, and install scripts ship with the feature.
 - **Own the loop.** Design, implement, test with real streams/games, patch from feedback, then package again.
 - **Use AI to go faster, not to skip judgment.** Coding agents help with scaffolding, refactors, research, and first drafts. I set the product goals, review diffs, write or tighten tests, and decide what is good enough to ship.
