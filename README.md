@@ -24,6 +24,16 @@ I use AI coding agents to move faster. I still decide the architecture, run the 
 
 <img src="assets/poolland-logo.svg" alt="Poolland" height="40" />
 
+<p>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+<img src="https://img.shields.io/badge/WebSocket-302E31?style=flat-square" alt="WebSocket" />
+<img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+<img src="https://img.shields.io/badge/Workers%20%7C%20D1%20%7C%20DO-F38020?style=flat-square" alt="Workers D1 DO" />
+<img src="https://img.shields.io/badge/Google-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google" />
+<img src="https://img.shields.io/badge/OAuth%20%2F%20GIS-4285F4?style=flat-square" alt="OAuth GIS" />
+</p>
+
 A browser 8-ball game with ridiculous cues (hot dog, watermelon, the usual suspects). You can play hot-seat on one machine or create an online room and send a code to a friend.
 
 **[Play it here](https://poolland.qaulity1441.workers.dev/)**
@@ -33,6 +43,15 @@ Built with TypeScript and Vite. Online rooms run on Cloudflare Workers and Durab
 ---
 
 ### QA Autopilot
+
+<p>
+<img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" />
+<img src="https://img.shields.io/badge/Claude-D97706?style=flat-square" alt="Claude" />
+<img src="https://img.shields.io/badge/TestRail-1f6feb?style=flat-square" alt="TestRail" />
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/QA-1f6feb?style=flat-square" alt="QA" />
+</p>
 
 I'm building an end-to-end QA workflow around tools I already know: **Jira, Claude, TestRail, and Playwright**.
 
@@ -46,6 +65,18 @@ Nothing marks a case Passed without evidence. Nothing hits TestRail without a pe
 
 <img src="assets/spindle-challenge-wheel.png" alt="Spindle Challenge Wheel" height="40" />
 
+<p>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" />
+<img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+<img src="https://img.shields.io/badge/Workers-F38020?style=flat-square" alt="Workers" />
+<img src="https://img.shields.io/badge/Google-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google" />
+<img src="https://img.shields.io/badge/OAuth%20%2F%20GIS-4285F4?style=flat-square" alt="OAuth GIS" />
+<img src="https://img.shields.io/badge/OBS-302E31?style=flat-square&logo=obsstudio&logoColor=white" alt="OBS" />
+<img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" />
+</p>
+
 A challenge spinner for streams and communities. Pick a game, spin for a random challenge, drop it over OBS. There's a daily draw so everyone gets the same challenge that UTC day, Google sign-in so settings can sync, Discord posts for the dailies, and a long list of supported games.
 
 **[Open Challenge Wheel](https://quality1441.github.io/challenge-wheel/)**
@@ -54,13 +85,29 @@ A challenge spinner for streams and communities. Pick a game, spin for a random 
 
 ### Stream the Spire
 
+<p>
+<img src="https://img.shields.io/badge/C%23-.NET-239120?style=flat-square&logo=csharp&logoColor=white" alt="C# .NET" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/OBS-302E31?style=flat-square&logo=obsstudio&logoColor=white" alt="OBS" />
+<img src="https://img.shields.io/badge/WebSocket-302E31?style=flat-square" alt="WebSocket" />
+<img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
+</p>
+
 When I stream *Slay the Spire 2*, I want the audience to see card, relic, and potion pickups without me describing every one. Stream the Spire is a game mod plus a local server plus a transparent OBS overlay that pops those toasts live.
 
-**[GitHub](https://github.com/quality1441/stream-the-spire)** · C# / .NET · Windows release zip · layout and toast modes you can tweak
+**[GitHub](https://github.com/quality1441/stream-the-spire)** · Windows release zip · layout and toast modes you can tweak
 
 ---
 
 ### Lightweight VTuber tool (in progress)
+
+<p>
+<img src="https://img.shields.io/badge/OBS-302E31?style=flat-square&logo=obsstudio&logoColor=white" alt="OBS" />
+<img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
+<img src="https://img.shields.io/badge/Realtime-tracking-6b7280?style=flat-square" alt="Realtime tracking" />
+<img src="https://img.shields.io/badge/in%20progress-c2410c?style=flat-square" alt="in progress" />
+</p>
 
 A lot of VTuber software is heavier than smaller creators can spare while gaming. I'm working on something lighter that still covers the useful tracking and OBS-friendly output. I'll link a public demo when there's a build others can run.
 
